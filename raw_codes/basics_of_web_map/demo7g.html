@@ -20,7 +20,7 @@
         ),
     );
 
-    const geourl = 'https://geoportal.muenchen.de/geoserver/gsm_wfs/vablock_bezirksteil_opendata/ows?';
+    const geourl = 'https://geoportal.muenchen.de/geoserver/gsm_wfs/vablock_bezirksteil/ows?';
     const my_basemap = new Cesium.OpenStreetMapImageryProvider({
         url : 'https://a.tile.openstreetmap.org/'
       });
@@ -32,7 +32,7 @@
         format : 'image/png',
         transparent : true,
         },
-      layers : 'vablock_bezirksteil_opendata',
+      layers : 'vablock_bezirksteil',
         EPSG: '4326'
       });
 

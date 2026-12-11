@@ -1,0 +1,93 @@
+@startuml
+title Loading and Initialization of demo3a.html
+
+autonumber
+hide footbox
+
+skinparam sequence {
+    ArrowColor #444444
+    ParticipantBackgroundColor #F8F9FA
+    ParticipantBorderColor #666666
+    LifeLineBorderColor #999999
+}
+
+actor "User" as User
+participant "Browser /\nHTML Parser" as Browser
+participant "JavaScript Engine" as JS
+participant "jsDelivr CDN\nOpenLayers 7.2.2" as CDN
+participant "Application Resources" as App
+participant "Map Instance\nol.Map" as Map
+participant "OSM Tile Server" as OSM
+
+== HTML head: OpenLayers JavaScript ==
+
+User -> Browser: Request demo3a.html
+activate Browser
+Browser -> Browser: Start parsing the HTML head
+
+Browser -> CDN: GET ol@v7.2.2/dist/ol.js
+CDN --> Browser: Return ol.js
+
+Browser -> JS: Parse and execute ol.js
+activate JS
+JS --> Browser: Expose the global ol object
+deactivate JS
+
+== Stylesheets ==
+
+Browser -> CDN: GET ol@v7.2.2/ol.css
+CDN --> Browser: Return the OpenLayers stylesheet
+
+Browser -> App: GET demo3a.css
+App --> Browser: Return the custom stylesheet
+Browser -> Browser: Process the stylesheets and build the CSSOM
+
+note over Browser, App
+Verified demo3a.css rules:
+#map fills the available width and vertical area.
+.box is positioned at top: 50px and right: 50px,
+with a red background, white text, and a 100 x 100 px size.
+end note
+
+== HTML body and application script ==
+
+Browser -> Browser: Create the #map div\nCreate the .box div
+
+Browser -> App: GET demo3a.js
+App --> Browser: Return the external application script
+
+Browser -> JS: Parse and execute demo3a.js
+activate JS
+
+JS -> JS: Create the OSM source\nnew ol.source.OSM()
+JS -> JS: Create the tile layer\nnew ol.layer.Tile({source: osmSource})
+JS -> JS: Create the view\ncenter: [1287392, 6123424], zoom: 10
+
+JS -> Map: Create the map\nnew ol.Map({target: "map", layers: [tileLayer], view: view})
+activate Map
+
+Map -> Browser: Bind the map to the #map DOM element
+Map ->> OSM: Request the tiles required by the current view
+
+JS --> Browser: Finish demo3a.js execution
+deactivate JS
+
+Browser -> Browser: Finish HTML parsing
+
+== Asynchronous map rendering ==
+
+OSM -->> Map: Return tile data asynchronously
+Map -> Map: Render the map tiles
+Browser --> User: Display the page and map
+
+deactivate Map
+deactivate Browser
+
+note over JS, OSM
+Verified from demo3a.js:
+The map uses an OpenStreetMap tile source,
+the specified center and zoom level,
+and the HTML element with the ID "map" as its target.
+Tile requests and responses are asynchronous.
+end note
+@enduml

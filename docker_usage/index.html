@@ -1298,7 +1298,7 @@ murat.kendir@tum.de
 </ul>
 </li>
 </ul>
-<figure style="width:%100;text-align: center;">
+<figure style="width:100%;text-align:center;">
   <img src="../images/docker_usage/iximiuz_docker_container.png" alt="Play with Docker" style="border:3px solid darkgray">
   <figcaption>Iximiuz Docker Playground</figcaption>
 </figure>
@@ -1376,7 +1376,7 @@ This web site provides a browser-based Command Line Interface (CLI) with a prein
 </ul>
 <h3 id="23-what-actually-happens-after-executing-the-docker-run-command">2.3. What actually happens after executing the "docker run" command?</h3>
 <ul class="task-list">
-<li>The Docker app checked if the requested image (grafana/grafana:latest) already exists in our host machine. </li>
+<li>The Docker app checked if the requested image (grafana/grafana:12.4.1) already exists in our host machine. </li>
 <li>
 <p>If it is not available, it tries to download it from <strong>Docker Hub</strong> by searching for the same image name.</p>
 </li>
@@ -1401,7 +1401,7 @@ This web site provides a browser-based Command Line Interface (CLI) with a prein
 <p>If you see multiple Docker containers running and a number of irrelevant Docker images on your system, you can remove them by following the instructions below. If not, you can move on to the next topic.</p>
 <ul class="task-list">
 <li class="task-list-item"><input type="checkbox"/> Try deleting the image:</li>
-<li><code>docker rmi grafana/grafana:latest</code></li>
+<li><code>docker rmi grafana/grafana:12.4.1</code></li>
 <li class="task-list-item"><input type="checkbox"/> When an image is referenced to a container, the terminal will show an error and the container may still be running. So what we need to do is first stop the running container and then remove the referenced container:</li>
 <li><code>docker stop CONTAINER_NAME</code></li>
 <li>or alternatively use the container ID shown in<ul>
@@ -1418,7 +1418,7 @@ This web site provides a browser-based Command Line Interface (CLI) with a prein
 </ul>
 </li>
 <li class="task-list-item"><input type="checkbox"/> Finally, remove the image from your instance:</li>
-<li><code>docker rmi grafana/grafana:latest</code></li>
+<li><code>docker rmi grafana/grafana:12.4.1</code></li>
 </ul>
 <h3 id="25-docker-cheatsheet-and-the-relevance-between-linux-commands">2.5. Docker Cheatsheet and the Relevance between linux commands</h3>
 <p>Many command abbreviations are inherited from Linux/Unix-based systems. These long command names can be used, for example, to make it easier to memorize abbreviated commands:</p>

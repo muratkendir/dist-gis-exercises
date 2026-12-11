@@ -5,7 +5,7 @@ const map = new ol.Map({
         source: new ol.source.OSM()}),
       new ol.layer.Image({
         source: new ol.source.ImageWMS({
-          url: 'https://geoportal.muenchen.de/geoserver/gsm_wfs/awm_wertstoffhoefe_opendata/ows',
+          url: 'https://geoportal.muenchen.de/geoserver/gsm_wfs/awm_wertstoffhoefe/ows',
           params: {'LAYERS': 'awm_wertstoffhoefe_opendata'},
           }),
       }),
