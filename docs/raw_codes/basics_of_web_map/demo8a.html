@@ -19,13 +19,14 @@
       }),
       fullscreenButton: true,
       terrainProvider: new Cesium.CesiumTerrainProvider({
-        url: 'https://web3d.basemap.de/cesium/dgm5-mesh',
+        url: 'https://sgx.geodatenzentrum.de/gdz_basemapde_3d_gelaende/dgm5_4326_mesh',
         credit: new Cesium.Credit("\u0026copy; 2023 basemap.de", true)
       }),
     });
     
     var tileset = viewer.scene.primitives.add(new Cesium.Cesium3DTileset({
-      url: 'https://web3d.basemap.de/cesium/buildings-fly/root.json'
+      url: 'https://sgx.geodatenzentrum.de/gdz_basemapde_3d_gebaeude/lod2_4326_dgm5.json',
+        credit: new Cesium.Credit("\u0026copy; 2026 basemap.de", true)
     }));
 
     var cityStyle = new Cesium.Cesium3DTileStyle({

@@ -63,7 +63,7 @@ There are multiple ways to do so:
   - Type: ```help(any_shorten_form)```
 
 ### 1.1. Examine a WMS service with OWSLib
-Select any Web Map Service (WMS) from your previous work, or select a random WMS that covers the city of Hamburg in whole or in part. (If you want to add a random WMS, revisit the [Hamburg TransparenzPortal](https://transparenz.hamburg.de) or [geoportal.de](https://geoportal.de) or [INSPIRE Geoportal](https://inspire-geoportal.ec.europa.eu) websites to search for the appropriate web service.)
+Select any Web Map Service (WMS) from your previous work, or select a random WMS that covers the city of Hamburg in whole or in part. (If you want to add a random WMS, revisit the [Hamburg TransparenzPortal](https://transparenz.hamburg.de) or [geoportal.de](https://geoportal.de) or [INSPIRE Data Portal](https://data.europa.eu/data/datasets?source_type=geospatial) websites to search for the appropriate web service.)
 
 
 ```python
@@ -116,12 +116,12 @@ list(mytest.operations)
 
 
 
-    [<owslib.map.wms130.OperationMetadata at 0x745d0c2c70e0>,
-     <owslib.map.wms130.OperationMetadata at 0x745d0c2c7980>,
-     <owslib.map.wms130.OperationMetadata at 0x745d0c2c7ad0>,
-     <owslib.map.wms130.OperationMetadata at 0x745d0c2c7b60>,
-     <owslib.map.wms130.OperationMetadata at 0x745d0c2c7bf0>,
-     <owslib.map.wms130.OperationMetadata at 0x745d0c2c7c80>]
+    [<owslib.map.wms130.OperationMetadata at 0x7e298c2ea270>,
+     <owslib.map.wms130.OperationMetadata at 0x7e298c2ea360>,
+     <owslib.map.wms130.OperationMetadata at 0x7e298c2ea4b0>,
+     <owslib.map.wms130.OperationMetadata at 0x7e298c2ea540>,
+     <owslib.map.wms130.OperationMetadata at 0x7e298c2ea5d0>,
+     <owslib.map.wms130.OperationMetadata at 0x7e298c2ea660>]
 
 
 
@@ -155,7 +155,7 @@ print(mytest.operations[5].name)
 ```python
 # type(mytest.getServiceXML())
 # Specify your own relative or full path to save the XML file, if it is required.
-with open("../responses/exr4/my_wms_servicexml.xml", "wb") as my_wms_xml:
+with open("responses/web_mapping/my_wms_servicexml.xml", "wb") as my_wms_xml:
         my_wms_xml.write(mytest.getServiceXML())
 ```
 
@@ -173,7 +173,7 @@ print(mytest['WMS_DGM1_HAMBURG'].styles, '\n')
 print(mytest.getOperationByName('GetMap').formatOptions)
 ```
 
-    ['EPSG:25833', 'EPSG:4647', 'EPSG:4258', 'EPSG:31467', 'EPSG:3044', 'EPSG:4326', 'EPSG:3857', 'EPSG:25832', 'CRS:84'] 
+    ['EPSG:31467', 'EPSG:3857', 'EPSG:4326', 'EPSG:4258', 'CRS:84', 'EPSG:25833', 'EPSG:25832', 'EPSG:3044', 'EPSG:4647'] 
     
     (8.482047, 53.385591, 10.355638, 53.941383) 
     
@@ -226,44 +226,13 @@ display(map)
 
 You can change the basemap by importing "basemaps" class into your code.
 
-
-```python
-from ipyleaflet import Map, basemaps
-from ipywidgets.embed import embed_minimal_html
-import IPython
-
-
-center = (53.547668, 9.985685)
-map = Map(basemap=basemaps.CartoDB.Positron, center=center, zoom=13)
-#display(map)
-src = '../raw_codes/web_mapping/ipyleaflet_basemap.html'
-embed_minimal_html(src, views=[map])
-IPython.display.IFrame(src, width='100%', height='300px')
-```
-
-
-
-
-
-<iframe
-    width="100%"
-    height="300px"
-    src="../raw_codes/web_mapping/ipyleaflet_basemap.html"
-    frameborder="0"
-    allowfullscreen
-
-></iframe>
-
-
-
-
 Now, we can add our WMS service to the leaflet widget by specifying the connectiond details.
 
 
 ```python
 from ipyleaflet import Map, basemaps, WMSLayer
 center = (53.547668, 9.985685)
-map = Map(basemap=basemaps.CartoDB.Positron, center=center, zoom=13)
+map = Map(basemap=basemaps.OpenStreetMap.Mapnik, center=center, zoom=13)
 wms = WMSLayer(
     url='https://geodienste.hamburg.de/HH_WMS_DGM1',
     layers='WMS_DGM1_HAMBURG',
@@ -286,7 +255,7 @@ Alternatively, you can call any WMS parameter including URL from the former OWSL
 
 ```python
 center = (53.547668, 9.985685)
-map = Map(basemap=basemaps.CartoDB.Positron, center=center, zoom=13)
+map = Map(basemap=basemaps.OpenStreetMap.Mapnik, center=center, zoom=13)
 
 # print(mytest.url) # Shows the URL of WMS Server
 # list(mytest.items()) # Lists the available layers
@@ -318,7 +287,7 @@ map
 ```python
 from ipyleaflet import Map, basemaps, WMSLayer, SplitMapControl
 
-m = Map(basemap=basemaps.CartoDB.Positron, center=center, zoom=16)
+m = Map(basemap=basemaps.OpenStreetMap.Mapnik, center=center, zoom=16)
 wms1 = WMSLayer(
     url='https://geodienste.hamburg.de/HH_WMS_INSPIRE_Gebaeude_2D_ALKIS',
     layers='BU.Building',
@@ -351,7 +320,7 @@ m
 
 - You might be wondering what happens to the console (or terminal window) after running the leaflet widget. The console is still there. All you need to show it again is to enable the console by going to View > Show Log Console in the python notebook window.
 
-![Show Log Console](../images/web_mapping/python_show_log_console.png)
+![Show Log Console](images/web_mapping/python_show_log_console.png)
 
 - In the next exercise you will experience how to drag a marker on the map and then send/print its coordinates to the console.
 
@@ -371,7 +340,7 @@ marker = Marker(location=center, draggable=True)
 marker.observe(on_location_changed, 'location')
 
 # help(marker.observe)
-map = Map(basemap=basemaps.CartoDB.Positron, center=center, zoom=13)
+map = Map(basemap=basemaps.OpenStreetMap.Mapnik, center=center, zoom=13)
 map.add(marker)
 wms = WMSLayer(
     url='https://geodienste.hamburg.de/HH_WMS_DGM1',
@@ -770,7 +739,7 @@ Remove all previous code and add the following lines to the \<script\> tag.
 // Add following code to activate Cesium viewer with terrain model provided by
 // swisstopo team and coumented here: https://api3.geo.admin.ch/services/sdiservices.html
 const viewer = new Cesium.Viewer("cesiumContainer", {
-      terrain: new Cesium.Terrain(Cesium.CesiumTerrainProvider.fromUrl("https://3d.geo.admin.ch/1.0.0/ch.swisstopo.terrain.3d/default/20200520/4326/"))
+      terrain: new Cesium.Terrain(Cesium.CesiumTerrainProvider.fromUrl("https://3d.geo.admin.ch/ch.swisstopo.terrain.3d/v1/20250101/"))
 });
 ```
 
