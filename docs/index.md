@@ -1,4 +1,4 @@
-# dist-gis-exercises
+# Distributed GIS & Cloud Computing - Exercises (dist-gis-exercises)
 
 ## The notebooks used in the "Distributed Geoinformation Systems and Cloud Computing" courses
 
@@ -19,12 +19,12 @@ Last Updated : WiSe 2026 - 2027
 ## Exercises
 
 - Exercise 1:
-    - [Distributed Systems](distributed_systems.md)
-    - [Computer Networks & Internet](networks_internet.md)
+    - [Distributed Systems](distributed_systems/distributed_systems.md)
+    - [Computer Networks & Internet](networks_internet/networks_internet.md)
 - Exercise 2:
-    - [Docker Usage](docker_usage.md) 
-    - [Introduction to Python (Optional)](intro_python.md) 
-    - [Spatial Data Infrastructures](sdis.md)
+    - [Docker Usage](docker_usage/docker_usage.md) 
+    - [Introduction to Python](intro_python/intro_python.md) 
+    - [Spatial Data Infrastructures](sdis/sdis.md)
 - Exercise 3:
     - [Basics of Web Mapping](basics_of_web_mapping.md)
     - [Web Services & Web Mapping in 2D / 3D](web_mapping.md)

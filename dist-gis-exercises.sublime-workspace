@@ -140,14 +140,456 @@
 	"buffers":
 	[
 		{
-			"file": "/home/murat/gitpot/citydb-3dtiler/mkdocs.yml",
-			"file_size": 2134,
-			"file_write_time": 134402628168267946,
+			"file": "docs/stylesheets/extra.css",
+			"file_size": 509,
+			"file_write_time": 134419038623750108,
 			"settings":
 			{
-				"buffer_size": 2134,
+				"buffer_size": 502,
+				"encoding": "UTF-8",
 				"line_ending": "Unix"
-			}
+			},
+			"undo_stack":
+			[
+				[
+					3,
+					1,
+					"insert",
+					{
+						"characters": "\nfont"
+					},
+					"BgAAAJ8BAAAAAAAAoAEAAAAAAAAAAAAAoAEAAAAAAACiAQAAAAAAAAAAAACiAQAAAAAAAKMBAAAAAAAAAAAAAKMBAAAAAAAApAEAAAAAAAAAAAAApAEAAAAAAAClAQAAAAAAAAAAAAClAQAAAAAAAKYBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAnwEAAAAAAACfAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					4,
+					1,
+					"insert",
+					{
+						"characters": "-famil"
+					},
+					"BgAAAKYBAAAAAAAApwEAAAAAAAAAAAAApwEAAAAAAACoAQAAAAAAAAAAAACoAQAAAAAAAKkBAAAAAAAAAAAAAKkBAAAAAAAAqgEAAAAAAAAAAAAAqgEAAAAAAACrAQAAAAAAAAAAAACrAQAAAAAAAKwBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApgEAAAAAAACmAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					5,
+					1,
+					"insert_completion",
+					{
+						"completion": "font-family: $0;",
+						"format": "snippet",
+						"keep_prefix": false,
+						"must_insert": false,
+						"trigger": "font-family"
+					},
+					"AgAAAKIBAAAAAAAAogEAAAAAAAAKAAAAZm9udC1mYW1pbKIBAAAAAAAAsAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAArAEAAAAAAACsAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					6,
+					1,
+					"insert",
+					{
+						"characters": "Geor"
+					},
+					"BAAAAK8BAAAAAAAAsAEAAAAAAAAAAAAAsAEAAAAAAACxAQAAAAAAAAAAAACxAQAAAAAAALIBAAAAAAAAAAAAALIBAAAAAAAAswEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAArwEAAAAAAACvAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					7,
+					1,
+					"insert",
+					{
+						"characters": "gia"
+					},
+					"AwAAALMBAAAAAAAAtAEAAAAAAAAAAAAAtAEAAAAAAAC1AQAAAAAAAAAAAAC1AQAAAAAAALYBAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAswEAAAAAAACzAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					1,
+					"",
+					null,
+					"AQAAAK8BAAAAAAAAzwEAAAAAAAAIAAAAR2VvcmdpYTs",
+					"AQAAAAAAAAABAAAAtwEAAAAAAACvAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					19,
+					1,
+					"insert",
+					{
+						"characters": "Georgia,"
+					},
+					"CAAAAK8BAAAAAAAAsAEAAAAAAAAAAAAAsAEAAAAAAACxAQAAAAAAAAAAAACxAQAAAAAAALIBAAAAAAAAAAAAALIBAAAAAAAAswEAAAAAAAAAAAAAswEAAAAAAAC0AQAAAAAAAAAAAAC0AQAAAAAAALUBAAAAAAAAAAAAALUBAAAAAAAAtgEAAAAAAAAAAAAAtgEAAAAAAAC3AQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAArwEAAAAAAACvAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					20,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAALcBAAAAAAAAuAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAtwEAAAAAAAC3AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					24,
+					1,
+					"",
+					null,
+					"AQAAAK8BAAAAAAAA8wEAAAAAAAApAAAAR2VvcmdpYSwgIlRpbWVzIE5ldyBSb21hbiIsIFRpbWVzLCBzZXJpZjs",
+					"AQAAAAAAAAABAAAA2AEAAAAAAACvAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					25,
+					1,
+					"insert",
+					{
+						"characters": ";"
+					},
+					"AQAAAPMBAAAAAAAA9AEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA8wEAAAAAAADzAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					28,
+					1,
+					"left_delete",
+					null,
+					"AQAAAIoBAAAAAAAAigEAAAAAAAABAAAAOA",
+					"AQAAAAAAAAABAAAAiwEAAAAAAACLAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					29,
+					1,
+					"insert",
+					{
+						"characters": "7"
+					},
+					"AQAAAIoBAAAAAAAAiwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAigEAAAAAAACKAQAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "README.md",
+			"file_size": 1461,
+			"file_write_time": 134419079534338419,
+			"settings":
+			{
+				"buffer_size": 1461,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					9,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAPIBAAAAAAAA8wEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA8gEAAAAAAADyAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					1,
+					"paste",
+					null,
+					"AQAAAPIBAAAAAAAAAwIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA8gEAAAAAAADyAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					20,
+					1,
+					"paste",
+					null,
+					"AQAAALABAAAAAAAAwwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAsAEAAAAAAACwAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					21,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAMMBAAAAAAAAxAEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAwwEAAAAAAADDAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					28,
+					1,
+					"paste",
+					null,
+					"AQAAAFYCAAAAAAAAYgIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAVgIAAAAAAABWAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					29,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAGICAAAAAAAAYwIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAYgIAAAAAAABiAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					37,
+					2,
+					"left_delete",
+					null,
+					"AgAAAJMCAAAAAAAAkwIAAAAAAAAKAAAAKE9wdGlvbmFsKZICAAAAAAAAkgIAAAAAAAABAAAAIA",
+					"AQAAAAAAAAABAAAAnQIAAAAAAACTAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					39,
+					1,
+					"paste",
+					null,
+					"AQAAAJkCAAAAAAAApQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAmQIAAAAAAACZAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					40,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAKUCAAAAAAAApgIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApQIAAAAAAAClAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					46,
+					1,
+					"insert",
+					{
+						"characters": "sdis/"
+					},
+					"BQAAAOICAAAAAAAA4wIAAAAAAAAAAAAA4wIAAAAAAADkAgAAAAAAAAAAAADkAgAAAAAAAOUCAAAAAAAAAAAAAOUCAAAAAAAA5gIAAAAAAAAAAAAA5gIAAAAAAADnAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA4gIAAAAAAADiAgAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "mkdocs.yml",
+			"file_size": 1437,
+			"file_write_time": 134419079388610307,
+			"settings":
+			{
+				"buffer_size": 1437,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					3,
+					1,
+					"paste",
+					null,
+					"AQAAAGMBAAAAAAAAdgEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAYwEAAAAAAABjAQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					4,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAHYBAAAAAAAAdwEAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAdgEAAAAAAAB2AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					7,
+					1,
+					"paste",
+					null,
+					"AQAAAP0BAAAAAAAACQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA/QEAAAAAAAD9AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					8,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAAkCAAAAAAAACgIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACQIAAAAAAAAJAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					11,
+					1,
+					"left_delete",
+					null,
+					"AQAAAAwAAAAAAAAADAAAAAAAAAAUAAAAZGlzdC1naXMtZXhlcmNpc2VzICg",
+					"AQAAAAAAAAABAAAAIAAAAAAAAAAMAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					14,
+					1,
+					"left_delete",
+					null,
+					"AQAAADkAAAAAAAAAOQAAAAAAAAABAAAAKQ",
+					"AQAAAAAAAAABAAAAOgAAAAAAAAA6AAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					19,
+					1,
+					"paste",
+					null,
+					"AQAAADECAAAAAAAAPQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAMQIAAAAAAAAxAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					20,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAD0CAAAAAAAAPgIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPQIAAAAAAAA9AgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					26,
+					2,
+					"left_delete",
+					null,
+					"AgAAACMCAAAAAAAAIwIAAAAAAAAKAAAAKE9wdGlvbmFsKSICAAAAAAAAIgIAAAAAAAABAAAAIA",
+					"AQAAAAAAAAABAAAALQIAAAAAAAAjAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					29,
+					1,
+					"insert",
+					{
+						"characters": "sdis/"
+					},
+					"BQAAAGoCAAAAAAAAawIAAAAAAAAAAAAAawIAAAAAAABsAgAAAAAAAAAAAABsAgAAAAAAAG0CAAAAAAAAAAAAAG0CAAAAAAAAbgIAAAAAAAAAAAAAbgIAAAAAAABvAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAagIAAAAAAABqAgAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "docs/index.md",
+			"file_size": 1526,
+			"file_write_time": 134419079460880125,
+			"settings":
+			{
+				"buffer_size": 1526,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					5,
+					1,
+					"paste",
+					null,
+					"AQAAAPgBAAAAAAAACwIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA+AEAAAAAAAD4AQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					6,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAAsCAAAAAAAADAIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACwIAAAAAAAALAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					14,
+					1,
+					"paste",
+					null,
+					"AQAAAJQCAAAAAAAAoAIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAlAIAAAAAAACUAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					15,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAKACAAAAAAAAoQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAoAIAAAAAAACgAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					23,
+					2,
+					"left_delete",
+					null,
+					"AgAAANECAAAAAAAA0QIAAAAAAAAKAAAAKE9wdGlvbmFsKdACAAAAAAAA0AIAAAAAAAABAAAAIA",
+					"AQAAAAAAAAABAAAA2wIAAAAAAADRAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					26,
+					1,
+					"paste",
+					null,
+					"AQAAANICAAAAAAAA3gIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA0gIAAAAAAADSAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					27,
+					1,
+					"insert",
+					{
+						"characters": "/"
+					},
+					"AQAAAN4CAAAAAAAA3wIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA3gIAAAAAAADeAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					32,
+					1,
+					"paste",
+					null,
+					"AQAAAAIAAAAAAAAALwAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAgAAAAAAAAACAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					33,
+					1,
+					"insert",
+					{
+						"characters": " ("
+					},
+					"AgAAAC8AAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAxAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					35,
+					1,
+					"insert",
+					{
+						"characters": ")"
+					},
+					"AQAAAEMAAAAAAAAARAAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAQwAAAAAAAABDAAAAAAAAAP///////+9/"
+				],
+				[
+					39,
+					1,
+					"insert",
+					{
+						"characters": "sdis/"
+					},
+					"BQAAAEYDAAAAAAAARwMAAAAAAAAAAAAARwMAAAAAAABIAwAAAAAAAAAAAABIAwAAAAAAAEkDAAAAAAAAAAAAAEkDAAAAAAAASgMAAAAAAAAAAAAASgMAAAAAAABLAwAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARgMAAAAAAABGAwAAAAAAAAAAAAAAAPC/"
+				]
+			]
 		}
 	],
 	"build_system": "",
@@ -368,17 +810,16 @@
 	[
 		"/home/murat/gitpot/dist-gis-exercises",
 		"/home/murat/gitpot/dist-gis-exercises/docs",
-		"/home/murat/gitpot/dist-gis-exercises/docs/notebooks",
-		"/home/murat/gitpot/dist-gis-exercises/docs/notebooks/raw_codes",
-		"/home/murat/gitpot/dist-gis-exercises/docs/notebooks/raw_codes/basics_of_web_map",
-		"/home/murat/gitpot/dist-gis-exercises/other_sources",
-		"/home/murat/gitpot/dist-gis-exercises/other_sources/plantuml",
 		"/home/murat/gitpot/dist-gis-exercises/pdf_documents",
 		"/home/murat/gitpot/dist-gis-exercises/shared_w_geoserver",
 		"/home/murat/gitpot/dist-gis-exercises/spreadsheets"
 	],
 	"file_history":
 	[
+		"/home/murat/gitpot/dist-gis-exercises/mkdocs.yml",
+		"/home/murat/gitpot/dist-gis-exercises/docs/stylesheets/extra.css",
+		"/home/murat/gitpot/citydb-3dtiler/mkdocs.yml",
+		"/home/murat/gitpot/dist-gis-exercises/docs/extra_style.css",
 		"/home/murat/gitpot/dist-gis-exercises/docs/index.md",
 		"/home/murat/gitpot/dist-gis-exercises/docs/docker_usage.md",
 		"/home/murat/gitpot/dist-gis-exercises/README.md",
@@ -402,7 +843,6 @@
 		"/run/user/1000/gvfs/smb-share:server=129.187.38.127,share=public/kendir/index.html",
 		"/home/murat/gitpot/citydb-visualizer/citygml_data/australia_citygml_31254/Buildings_LoD_0_1_2.gml",
 		"/home/murat/gitpot/citydb-3dtiler/shared/maintanence_queries.sql",
-		"/home/murat/gitpot/dist-gis-exercises/mkdocs.yml",
 		"/home/murat/gitpot/dist-gis-exercises/docs/raw_codes/essentials_of_web_map/demo7d.html",
 		"/home/murat/gitpot/dist-gis-exercises/docs/raw_codes/essentials_of_web_map/demo7b.html",
 		"/home/murat/gitpot/dist-gis-exercises/docs/raw_codes/essentials_of_web_map/demo7c.html",
@@ -503,10 +943,7 @@
 		"/home/murat/gitpot/citydb-visualizer/sql_queries/view_material_data_only_by_objectclass.sql",
 		"/home/murat/gitpot/citydb-visualizer/sql_queries/material_data_by_properties_and_classes.sql",
 		"/home/murat/gitpot/citydb-visualizer/sql_queries/default_query.sql",
-		"/run/user/1000/gvfs/smb-share:server=gifs.gis.lrg.tum.de,share=intern/LHM Schulen (Donaubauer)/copc_files_yeltekin/info_GE009.json",
-		"/home/murat/Downloads/Foundations of SDI (S25)-Upload Deliverables Web Map Service-3379851/12_Richmond Baidoo_12077708_assignsubmission_file/Web Map service (RichElsa_group12)/Web Map service (Rich&Elsa_group12)/Get map Requests.txt",
-		"/home/murat/Downloads/Foundations of SDI (S25)-Upload Deliverables Web Map Service-3379851/11_Rexford Boafo Asiedu_12077727_assignsubmission_file/Deliverable 3_Web Map Service/3_getmap_requests.txt",
-		"/home/murat/Downloads/Foundations of SDI (S25)-Upload Deliverables Web Map Service-3379851/04_Yun Bao_12077718_assignsubmission_file/group4_wms_deliverables/getmap_requests.txt"
+		"/run/user/1000/gvfs/smb-share:server=gifs.gis.lrg.tum.de,share=intern/LHM Schulen (Donaubauer)/copc_files_yeltekin/info_GE009.json"
 	],
 	"find":
 	{
@@ -552,27 +989,85 @@
 		{
 			"sheets":
 			[
-			]
-		},
-		{
-			"sheets":
-			[
 				{
 					"buffer": 0,
-					"file": "/home/murat/gitpot/citydb-3dtiler/mkdocs.yml",
-					"selected": true,
+					"file": "docs/stylesheets/extra.css",
 					"semi_transient": false,
 					"settings":
 					{
-						"buffer_size": 2134,
+						"buffer_size": 502,
 						"regions":
 						{
 						},
 						"selection":
 						[
 							[
-								0,
-								0
+								395,
+								395
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/CSS/CSS.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "README.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1461,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								743,
+								743
+							]
+						],
+						"settings":
+						{
+							"mde.match_heading_hashes": false,
+							"syntax": "Packages/Markdown/Markdown.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "mkdocs.yml",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1437,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								623,
+								623
 							]
 						],
 						"settings":
@@ -582,13 +1077,50 @@
 							"translate_tabs_to_spaces": true
 						},
 						"translation.x": 0.0,
-						"translation.y": 1472.0,
+						"translation.y": 0.0,
 						"zoom_level": 1.0
 					},
 					"stack_index": 0,
 					"stack_multiselect": false,
 					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "docs/index.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1526,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								843,
+								843
+							]
+						],
+						"settings":
+						{
+							"mde.match_heading_hashes": false,
+							"syntax": "Packages/Markdown/Markdown.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"stack_multiselect": false,
+					"type": "text"
 				}
+			]
+		},
+		{
+			"sheets":
+			[
 			]
 		}
 	],
@@ -620,7 +1152,7 @@
 		"cols":
 		[
 			0.0,
-			0.791321511484,
+			0.511635171351,
 			1.0
 		],
 		"rows":

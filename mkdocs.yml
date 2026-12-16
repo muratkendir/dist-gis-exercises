@@ -1,4 +1,4 @@
-site_name: "dist-gis-exercises (Distributed GIS & Cloud Computing - Exercises)"
+site_name: "Distributed GIS & Cloud Computing - Exercises"
 repo_url: "https://github.com/muratkendir/dist-gis-exercises/"
 site_url: "https://muratkendir.github.io/dist-gis-exercises/"
 #edit_uri: "tree/main/docs"
@@ -8,12 +8,12 @@ exclude_docs: |
 nav:
   - Home: index.md
   - "Exercise 1" :
-    - "Distributed Systems" : distributed_systems.md
-    - "Networks & Internet" : networks_internet.md
+    - "Distributed Systems" : distributed_systems/distributed_systems.md
+    - "Networks & Internet" : networks_internet/networks_internet.md
   - "Exercise 2" :
-    - "Docker Usage" : docker_usage.md
-    - "Introduction to Python (Optional)" : intro_python.md
-    - "Spatial Data Infrastructures" : sdis.md
+    - "Docker Usage" : docker_usage/docker_usage.md
+    - "Introduction to Python" : intro_python/intro_python.md
+    - "Spatial Data Infrastructures" : sdis/sdis.md
   - "Exercise 3" :
     - "Basics of Web Mapping": basics_of_web_mapping.md
     - "Web Services & Web Mapping in 2D / 3D": web_mapping.md
@@ -27,7 +27,7 @@ nav:
     - "Linux w PIP": install_w_pip_on_lnx.md
 theme: material
 extra_css:
-  - extra_style.css
+  - stylesheets/extra.css
 markdown_extensions:
   - pymdownx.critic
   - pymdownx.caret

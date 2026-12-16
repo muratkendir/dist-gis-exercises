@@ -14,12 +14,12 @@ Contact: murat.kendir(at)tum.de
 ## Exercises
 
 - Exercise 1:
-    - [Distributed Systems](docs/distributed_systems.md)
-    - [Computer Networks & Internet](docs/networks_internet.md)
+    - [Distributed Systems](docs/distributed_systems/distributed_systems.md)
+    - [Computer Networks & Internet](docs/networks_internet/networks_internet.md)
 - Exercise 2:
-    - [Docker Usage](docs/docker_usage.md) 
-    - [Introduction to Python (Optional)](docs/intro_python.md) 
-    - [Spatial Data Infrastructures](docs/sdis.md)
+    - [Docker Usage](docs/docker_usage/docker_usage.md) 
+    - [Introduction to Python](docs/intro_python/intro_python.md) 
+    - [Spatial Data Infrastructures](docs/sdis/sdis.md)
 - Exercise 3:
     - [Basics of Web Mapping](docs/basics_of_web_mapping.md)
     - [Web Services & Web Mapping in 2D / 3D](docs/web_mapping.md)
