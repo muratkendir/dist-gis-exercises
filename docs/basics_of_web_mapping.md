@@ -253,7 +253,7 @@ Question : Which one is a correct definition for a WMS service in OpenLayers?
 new ol.layer.Image({
         source: new ol.source.ImageWMS({
           url: 'https://geoportal.muenchen.de/geoserver/gsm_wfs/awm_wertstoffhoefe/ows',
-          params: {'LAYERS': 'awm_wertstoffhoefe_opendata'},
+          params: {'LAYERS': 'awm_wertstoffhoefe'},
           }),
 ```
 
@@ -262,7 +262,7 @@ new ol.layer.Image({
 new Image({
         source: new ImageWMS({
           url: 'https://geoportal.muenchen.de/geoserver/gsm_wfs/awm_wertstoffhoefe/ows',
-          params: {'LAYERS': 'awm_wertstoffhoefe_opendata'},
+          params: {'LAYERS': 'awm_wertstoffhoefe'},
           }),
 ```
 
@@ -469,7 +469,7 @@ const my_wmts = new ol.layer.Tile({
 [Cesium with camera initialization (demo7c.html)](raw_codes/basics_of_web_map/demo7c.html)
 
 ```javascript
-// Fly the camera to San Francisco at the given longitude, latitude, and height.
+// Fly the camera to Munich at the given longitude, latitude, and height.
     viewer.camera.flyTo({
       destination : Cesium.Cartesian3.fromDegrees(11.575,48.107, 4000),
       orientation : {
@@ -554,23 +554,41 @@ viewer.scene.setTerrain(
   - e.g. [BaseMap.de - LOD2 Buildings](https://basemap.de/produkte-und-dienste/3d/)
 
 ```javascript
-var tileset = viewer.scene.primitives.add(new Cesium.Cesium3DTileset({
-      url: 'https://web3d.basemap.de/cesium/buildings-fly/root.json'
-    }));
+async function addBuildings() {
+    const tileset = await Cesium.Cesium3DTileset.fromUrl(
+      'https://sgx.geodatenzentrum.de/gdz_basemapde_3d_gebaeude/lod2_4326_dgm5.json',
+    );
+    viewer.scene.primitives.add(tileset);
+    }
+addBuildings();
+```
+
+- In the newer Cesium versions, you can use the `try-catch` expressions instead of using `async function` definition.
+
+An example :
+```javascript
+try{
+    const tileset = await Cesium.Cesium3DTileset.fromUrl(
+      'https://sgx.geodatenzentrum.de/gdz_basemapde_3d_gebaeude/lod2_4326_dgm5.json',
+    );
+    viewer.scene.primitives.add(tileset);
+} catch (error) {
+  console.log(error);
+}
 ```
 
 - You can add attribute specific styles
 
 ```javascript
-var cityStyle = new Cesium.Cesium3DTileStyle({
-            color : {
-                conditions : [
-                   ["${surface} === 'wall'", "color('#f2f2f2')"],
-                   ["${surface} === 'roof'", "color('#ff5c4d')"],
-                   ["${surface} === 'bridge'", "color('#999999')"]
-                ]
-            },
-         });
+tileset.style = new Cesium.Cesium3DTileStyle({
+color : {
+        conditions : [
+            ["${surface} === 'wall'", "color('#f2f2f2')"],
+            ["${surface} === 'roof'", "color('#ff5c4d')"],
+            ["${surface} === 'bridge'", "color('#999999')"]
+        ]
+    },
+});
 ```
 
 ### 8.1. Enable Cesium 3DTiles Inspector

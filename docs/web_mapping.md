@@ -4,7 +4,7 @@
 
 <blockquote>
 Munich Technical University / Chair of Geoinformatics <br> 
-Murat Kendir*, Jicang Zhu, Prof. Thomas Kolbe <br> 
+Murat Kendir*, Rupal Srivastava, Prof. Thomas Kolbe <br> 
 murat.kendir@tum.de
 </blockquote>
 
@@ -160,10 +160,10 @@ with open("responses/web_mapping/my_wms_servicexml.xml", "wb") as my_wms_xml:
 ```
 
 - Check the saved XML file and try to find where the layers, bounding boxes or coordinate reference systems (CRSs) are defined.
-<blockquote> Reminder: Firefox and Google Chrome browsers have some extensions to visiualize XML files in a "pretty" way. Otherwise you can open the XML file with your favorite text editor and search for a "pretty print" solution. (For Example: XMLTools extension is available in the Notepad++ plugin repository.)
+<blockquote> Reminder: Firefox and Google Chrome browsers have some extensions to visualize XML files in a "pretty" way. Otherwise you can open the XML file with your favorite text editor and search for a "pretty print" solution. (For Example: XMLTools extension is available in the Notepad++ plugin repository.)
 </blockquote>
 
-- You can also send queries to get single images with predefined properties. To do that, you may need to expose more informaiton about the WMS service using following commands:
+- You can also send queries to get single images with predefined properties. To do that, you may need to expose more information about the WMS service using following commands:
 
 
 ```python
@@ -226,7 +226,7 @@ display(map)
 
 You can change the basemap by importing "basemaps" class into your code.
 
-Now, we can add our WMS service to the leaflet widget by specifying the connectiond details.
+Now, we can add our WMS service to the leaflet widget by specifying the connection details.
 
 
 ```python
@@ -281,7 +281,7 @@ map
 
 
 
-- ipyLeaflet allows users to create some interactions on their notebooks. Incidentally, it should be noted that these interactions may be less than using the leaflet library in pure JavaScript. Here is one of the posssible interaction of ipyleaflet package, which is clearly described in the [documentation page](https://ipyleaflet.readthedocs.io/en/latest/controls/split_map_control.html).
+- ipyLeaflet allows users to create some interactions on their notebooks. Incidentally, it should be noted that these interactions may be less than using the leaflet library in pure JavaScript. Here is one of the possible interaction of ipyleaflet package, which is clearly described in the [documentation page](https://ipyleaflet.readthedocs.io/en/latest/controls/split_map_control.html).
 
 
 ```python
@@ -427,7 +427,7 @@ var map = new ol.Map({
         })
       });
 ```
-- Check following web documentation pages to investiage called classes in the code above.
+- Check following web documentation pages to investigate the used classes in the code above.
   - [ol.Map Class](https://openlayers.org/en/latest/apidoc/module-ol_Map-Map.html)
   - [ol.layer.Tile Class](https://openlayers.org/en/latest/apidoc/module-ol_layer_Tile-TileLayer.html)
   - [ol.View Class](https://openlayers.org/en/latest/apidoc/module-ol_View-View.html)
@@ -471,7 +471,7 @@ IPython.display.IFrame(src, width='100%', height='300px')
 
 
 
-- Alternatively, you can play with the file in a playground-like web applicaiton like fiddle:
+- Alternatively, you can play with the file in a playground web application like fiddle:
   - [Copy & Edit the HTML + JavaScript bundle in JSFiddle](https://jsfiddle.net/muratkendir/7k1pxhsm/)
   - Note that the basemap is still OSM, but all of Germany is covered by a WMS layer provided by basemap.de (zoom out until you see the European continent)
 
@@ -521,14 +521,15 @@ IPython.display.IFrame(src, width='100%', height='400px')
 - Then one of the possible imagery provider class "OpenStreetMap" called into the DOM element called "cesiumContainer"
   - [OpenStreetMapImageryProvider](https://cesium.com/learn/cesiumjs/ref-doc/OpenStreetMapImageryProvider.html?classFilter=imageryprovider)
 
-- Camera is a need to set an oblique view to the interested area. There are multiple techniques to set a view (check the [link](https://cesium.com/learn/cesiumjs-learn/cesiumjs-camera/)), but one of the most used method is setting heading-pitch-roll angles. If you are unfmailiar with heading-pitch-roll angles, visit following page: [Heading(Yaw)-Pitch-Roll](https://en.wikipedia.org/wiki/Aircraft_flight_dynamics).
+- Camera is a need to set an oblique view to the interested area. There are multiple techniques to set a view (check the [link](https://cesium.com/learn/cesiumjs-learn/cesiumjs-camera/)), but one of the most used method is setting heading-pitch-roll angles. If you are unfamiliar with heading-pitch-roll angles, visit following page: [Heading(Yaw)-Pitch-Roll](https://en.wikipedia.org/wiki/Aircraft_flight_dynamics).
 ```JavaScript
 const viewer = new Cesium.Viewer('cesiumContainer', {
-  imageryProvider: new Cesium.OpenStreetMapImageryProvider({
-    url: 'https://a.tile.openstreetmap.org/'
-  }),
+  baseLayer,
   fullscreenButton: true
 });
+baseLayer: new Cesium.ImageryLayer(new Cesium.OpenStreetMapImageryProvider({
+    url: 'https://a.tile.openstreetmap.org/'
+  }));
 viewer.camera.flyTo({
   destination: Cesium.Cartesian3.fromDegrees(11.575, 48.107, 4000),
   orientation: {
@@ -538,7 +539,7 @@ viewer.camera.flyTo({
 });
 ```
 
->TIP : OpenStreetMapImageryProvider is only one of the available options for adding image layers to CesiumJS. You can type "ImageryProvider" in the serarch box on the API documentation page to find out all the possibilities.
+>TIP : OpenStreetMapImageryProvider is only one of the available options for adding image layers to CesiumJS. You can type "ImageryProvider" in the search box on the API documentation page to find out all the possibilities.
 
 - Similarly to OpenLayers code, you can add WMS service as a basemap option to the Cesium scene by specifying the parameters.
 
@@ -586,7 +587,7 @@ IPython.display.IFrame(src, width='100%', height='400px')
 
 
 
-- Also check the following samples and related API documentations to learn more about the possibilities in CeisumJS:
+- Also check the following samples and related API documentations to learn more about the possibilities in CesiumJS:
     - [Imagery Layers](https://sandcastle.cesium.com/?src=Imagery%20Layers.html&label=Beginner) | [API Docs - ImageryProvider](https://cesium.com/learn/cesiumjs/ref-doc/ImageryProvider.html)
     - [WMTS layer with Time dimension](https://sandcastle.cesium.com/?src=Web%20Map%20Tile%20Service%20with%20Time.html&label=Beginner) | [WebMapTileServiceImageryProvider](https://cesium.com/learn/cesiumjs/ref-doc/WebMapTileServiceImageryProvider.html)
     - [WMS GetFeatureInfo](https://sandcastle.cesium.com/?src=Web%20Map%20Service%20(WMS).html&label=Beginner) | (Check the ImageryProvider page)
@@ -725,7 +726,7 @@ IPython.display.IFrame(src, width='100%', height='400px')
 
 
 
-Just like 3D Tiles, terrain models can also be called from external sources. In this way, it is possible to provide moew accurate and precise terrain models which is a need especially when visualizing smaller buildings on bumpy areas (For example click to search button at right top side of the cesium widget and type "Neuschwanstein Castle").  
+Just like 3D Tiles, terrain models can also be called from external sources. In this way, it is possible to provide more accurate and precise terrain models which is a need especially when visualizing smaller buildings on bumpy areas (For example click to search button at right top side of the cesium widget and type "Neuschwanstein Castle").  
 
 ### 3.3. Adding custom terrain models, 3DTiles and WMS services to Cesium
 
@@ -737,7 +738,7 @@ Remove all previous code and add the following lines to the \<script\> tag.
 
 ```JavaScript
 // Add following code to activate Cesium viewer with terrain model provided by
-// swisstopo team and coumented here: https://api3.geo.admin.ch/services/sdiservices.html
+// swisstopo team and documented here: https://api3.geo.admin.ch/services/sdiservices.html
 const viewer = new Cesium.Viewer("cesiumContainer", {
       terrain: new Cesium.Terrain(Cesium.CesiumTerrainProvider.fromUrl("https://3d.geo.admin.ch/ch.swisstopo.terrain.3d/v1/20250101/"))
 });
