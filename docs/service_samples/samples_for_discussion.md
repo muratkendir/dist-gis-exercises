@@ -1,12 +1,21 @@
 # Samples for Discussion
 
-<img align="right" width=100 height=190 src="../images/TUM_Logo_blau_rgb_p.png"/>
+<!--<img align="right" width=100 height=190 src="../../images/TUM_Logo_blau_rgb_p.png"/>-->
+<img align="right" width=100 height=190 src="https://digit40.edu.sot.tum.de/resources/tum-logo-h126.png"/>
+
 <blockquote>
-Munich Technical University > Engineering & Design > Aerospace & Geodesy > Chair of Geoinformatics </br></br>
-Murat Kendir, Prof. Thomas Kolbe || murat.kendir@tum.de
+Munich Technical University / Chair of Geoinformatics <br> 
+Murat Kendir*, Prof. Thomas Kolbe <br> 
+<a mailto:"murat.kendir@tum.de">murat.kendir@tum.de</a>
 </blockquote>
 
-## Classification of OGC Web Services
+<blockquote>
+<i>Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu</i>
+</blockquote>
+
+<div align="right" style="font-size:0.75em;">v. WiSe 2026-2027</div>
+
+## Classification of OGC Web Services 
 
 ### CSW Servers (Catalog Service for the Web)
 
@@ -47,14 +56,12 @@ Murat Kendir, Prof. Thomas Kolbe || murat.kendir@tum.de
   - Capabilities URL : [https://sgx.geodatenzentrum.de/wmts_topplus_open/1.0.0/WMTSCapabilities.xml](https://sgx.geodatenzentrum.de/wmts_topplus_open/1.0.0/WMTSCapabilities.xml)
   - GetTile URL (sample) : [https://sgx.geodatenzentrum.de/wmts_topplus_open/tile/1.0.0/web/default/WEBMERCATOR/10/343/549.png](https://sgx.geodatenzentrum.de/wmts_topplus_open/tile/1.0.0/web/default/WEBMERCATOR/10/343/549.png)
 
-<blockquote style="background-color:ivory;">
-    TIP: An important clue about WMTS servers is that they work in a similar way to XYZ tiles. The key difference between XYZ tiles and TMS-based (Tile Map Specification) WMTS services is the order of the axes of the desired tile: </br>
-<ul>
-    <li>XYZ tiles is calling tile with this order: {Zoom Level/Z} / {Row Number/Y} / {Column Number/X}</li>
-    <li>WMTS service is calling tile with this order: {Zoom Level/Z} / {Column Number/X} / {Row Number/Y}</li>
-</ul>
-It is therefore theoretically possible to call a WMTS service as an XYZ tile layer. You can test the same service on QGIS by registering it as both WMTS and XYZ and changing the order of the {x} and {y} values.
-</blockquote>
+
+> TIP: An important clue about WMTS servers is that they work in a similar way to XYZ tiles. The key difference between XYZ tiles and TMS-based (Tile Map Specification) WMTS services is the order of the axes of the desired tile:
+    - XYZ tiles is calling tile with this order: {Zoom Level/Z} / {Row Number/Y} / {Column Number/X}
+    - WMTS service is calling tile with this order: {Zoom Level/Z} / {Column Number/X} / {Row Number/Y}
+    It is therefore theoretically possible to call a WMTS service as an XYZ tile layer. You can test the same service on QGIS by registering it as both WMTS and XYZ and changing the order of the {x} and {y} values.
+
 
 
 ### WFS Services (Web Feature Service)
@@ -118,6 +125,7 @@ from owslib.fes import PropertyIsLike
 #Specify the CSW Server
 my_csw = CatalogueServiceWeb('https://geoportal.bgr.de/smartfindersdi-csw/api?')
 
+#dir(my_csw.operations)
 #Check the available operations for the CSW service
 for op in my_csw.operations:
     print(op.name)
@@ -134,7 +142,7 @@ my_csw.getrecords2(constraints=[bremen_query], maxrecords=10)
 print(my_csw.results)
 
 # Check the available attributes and methods of any instance in the records object
-# print(dir( next(iter(my_csw.records)) ) )
+print(type( next(iter(my_csw.records)) ) )
 
 for x in my_csw.records:
   print(my_csw.records[x].identifier, ' : ', my_csw.records[x].title)
@@ -147,16 +155,17 @@ for x in my_csw.records:
     DescribeRecord
     Harvest
     {'matches': 15, 'returned': 10, 'nextrecord': 11}
-    4466C8F0-3CA5-4098-9869-DBA4269CF0C3  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC3110 Bremerhaven
-    3EE608D6-D46F-4406-933F-2492C55308D3  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC3118 Hamburg-West
-    AC3815DC-663E-4325-9283-CAC631989F15  :  Karte der oberflächennahen Rohstoffe der Bundesrepublik Deutschland 1:200.000 (KOR200) - CC 3118 Hamburg-West
-    B36CD520-A63B-4DEF-8F83-79DE64E07236  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC2310 Helgoland
-    8b70fe0f-0b03-477b-a3cd-c0f13a2c41b2  :  3D Modell des tieferen Untergrundes des Norddeutschen Beckens
-    66CFEE61-8B60-4DA7-9632-56753CE0BFE8  :  Schutzpotenzial der Grundwasserüberdeckung
-    a3f2f6a5-120c-4732-97a0-1db01f26557d  :  Processed seismic data of Cruise HE242
+    <class 'str'>
     d973f1af-db9f-4632-bd05-8964cc906b38  :  Processed seismic data of Cruise AL278 2006
-    8BEBDE77-8C6A-48D5-BBAA-C7D7EF01D85D  :  Schutzpotenzial der Grundwasserüberdeckung (WMS)
+    3EE608D6-D46F-4406-933F-2492C55308D3  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC3118 Hamburg-West
+    a3f2f6a5-120c-4732-97a0-1db01f26557d  :  Processed seismic data of Cruise HE242
+    B36CD520-A63B-4DEF-8F83-79DE64E07236  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC2310 Helgoland
+    4466C8F0-3CA5-4098-9869-DBA4269CF0C3  :  Bodenübersichtskarte 1:200.000 (BÜK200) - CC3110 Bremerhaven
+    1a699344-bc9b-42b7-a2a8-a30225de4401  :  Rohdaten der Hubschrauber-Magnetik (HMG) Gebiet 196 Gnarrenburg
     2bd333c5-ed2b-4bc2-9c43-eb735ba37f6c  :  Hubschrauber-Elektromagnetik (HEM) Gebiet 196 Gnarrenburg
+    267a0b5b-d74a-4372-b15f-5f75067c6870  :  Hubschrauber-Magnetik (HMG) Gebiet 196 Gnarrenburg
+    66CFEE61-8B60-4DA7-9632-56753CE0BFE8  :  Schutzpotenzial der Grundwasserüberdeckung
+    68ed3772-5417-47c5-96be-747cb148963e  :  Rohdaten der Hubschrauber-Radiometrie (HRD) Gebiet 196 Gnarrenburg
 
 
 ### Accessing to WMS services with Python
@@ -183,7 +192,7 @@ print(ops_list, '\n')
 print( list(my_wms.contents) )
 
 # Check the supported image formats by the WMS service
-# print(my_wms.getOperationByName('GetMap').formatOptions)
+print(my_wms.getOperationByName('GetMap').formatOptions)
 ```
 
     OGC:WMS
@@ -193,6 +202,7 @@ print( list(my_wms.contents) )
     ['GetCapabilities', 'GetMap', 'GetFeatureInfo', 'DescribeLayer', 'GetLegendGraphic', 'GetStyles'] 
     
     ['srtm_x-sar_mosaic', 'srtm_x-sar_hillshade_mosaic', 'srtm_x-sar_dem_mosaic', 'TDM90_AM2', 'TDM90_AMP', 'TDM90_COM', 'TDM90_COV', 'TDM90_DEM', 'TDM90_HEM', 'TDM90_LSM', 'TDM90_WAM', 'TDM_POLARDEM90_ANT_DEM', 'TDM_POLARDEM90_ANT_HSC', 'TDM_POLARDEM90_ANT_HSM', 'TDM_POLARDEM_ANT_COASTLINE', 'srtm_x-sar_hem_mosaic']
+    ['image/png', 'application/atom xml', 'application/atom+xml', 'application/geopackage+sqlite3', 'application/json;type=geojson', 'application/json;type=topojson', 'application/json;type=utfgrid', 'application/openlayers', 'application/openlayers10', 'application/openlayers2', 'application/openlayers3', 'application/pdf', 'application/rss xml', 'application/rss+xml', 'application/vnd.google-earth.kml', 'application/vnd.google-earth.kml xml', 'application/vnd.google-earth.kml+xml', 'application/vnd.google-earth.kml+xml;mode=networklink', 'application/vnd.google-earth.kmz', 'application/vnd.google-earth.kmz xml', 'application/vnd.google-earth.kmz+xml', 'application/vnd.google-earth.kmz;mode=networklink', 'application/vnd.mapbox-vector-tile', 'application/x-protobuf;type=mapbox-vector', 'application/x-sqlite3', 'atom', 'geojson', 'geopackage', 'geopkg', 'gpkg', 'image/geotiff', 'image/geotiff8', 'image/gif', 'image/gif;subtype=animated', 'image/jpeg', 'image/png8', 'image/png; mode=8bit', 'image/svg', 'image/svg xml', 'image/svg+xml', 'image/tiff', 'image/tiff8', 'image/vnd.jpeg-png', 'image/vnd.jpeg-png8', 'image/webp', 'kml', 'kmz', 'mbtiles', 'openlayers', 'pbf', 'rss', 'text/html; subtype=openlayers', 'text/html; subtype=openlayers10', 'text/html; subtype=openlayers2', 'text/html; subtype=openlayers3', 'topojson', 'utfgrid']
 
 
 
@@ -220,10 +230,10 @@ SERVICE=WMS\
 &TRANSPARENT=TRUE"""
 
 # So, you can test it with requests library too:
-test_wms = requests.get(sample_request)
+# test_wms = requests.get(sample_request)
 
 # Check the available methods and attributes for the requests object:
-# print(dir(test_wms))
+#print(dir(test_wms))
 
 # Render the response
 # Image(test_wms.content)
@@ -270,7 +280,7 @@ print( list(my_wmts.contents), '\n' )
 print(my_wmts.tilematrixsets, '\n')
 
 # Store the Capabilities document on to your computer
-with open("responses/samples_for_discussion/my_wmts_servicexml.xml", "wb") as wmts_xml:
+with open("responses/my_wmts_servicexml.xml", "wb") as wmts_xml:
         wmts_xml.write(my_wmts.getServiceXML())
         print ('File (' + wmts_xml.name + ') has been saved.')
 ```
@@ -281,9 +291,9 @@ with open("responses/samples_for_discussion/my_wmts_servicexml.xml", "wb") as wm
     
     ['de_basemapde_web_raster_farbe', 'de_basemapde_web_raster_grau'] 
     
-    {'DE_EPSG_25832_ADV': <owslib.wmts.TileMatrixSet object at 0x7e95475eb4a0>, 'DE_EPSG_3857_ADV': <owslib.wmts.TileMatrixSet object at 0x7e95475e80e0>, 'DE_EPSG_25833_ADV': <owslib.wmts.TileMatrixSet object at 0x7e95475e9c10>, 'GLOBAL_WEBMERCATOR': <owslib.wmts.TileMatrixSet object at 0x7e95475ead20>} 
+    {'DE_EPSG_25832_ADV': <owslib.wmts.TileMatrixSet object at 0x7df214a7c920>, 'DE_EPSG_3857_ADV': <owslib.wmts.TileMatrixSet object at 0x7df1ff8bc470>, 'DE_EPSG_25833_ADV': <owslib.wmts.TileMatrixSet object at 0x7df1ff8bcda0>, 'GLOBAL_WEBMERCATOR': <owslib.wmts.TileMatrixSet object at 0x7df1ff8bd310>} 
     
-    File (responses/samples_for_discussion/my_wmts_servicexml.xml) has been saved.
+    File (responses/my_wmts_servicexml.xml) has been saved.
 
 
 
@@ -352,7 +362,7 @@ my_objects = my_wfs.getfeature(
 print(my_wfs.getOperationByName('GetFeature').formatOptions)
 
 # Store the response file on to your computer
-with open("responses/samples_for_discussion/my_wfs_response.gml", "wb") as wfs_gml:
+with open("responses/my_wfs_response.gml", "wb") as wfs_gml:
         wfs_gml.write(my_objects.read())
         print ('File (' + wfs_gml.name + ') has been saved.')
 ```
@@ -366,7 +376,7 @@ with open("responses/samples_for_discussion/my_wfs_response.gml", "wb") as wfs_g
     ['welterbe:welterbe'] 
     
     ['{http://www.opengis.net/wfs}GML2']
-    File (responses/samples_for_discussion/my_wfs_response.gml) has been saved.
+    File (responses/my_wfs_response.gml) has been saved.
 
 
 ### Parsing XML/GML in Python
@@ -377,7 +387,7 @@ XML/GML files are often structured as complex data models. Storing responses is 
 - Reading the data source documentation that may be provided by the provider
 - An additional solution can be parsing XML files in Python with help of **xmltodict library**.
 
-![asd](images/samples_for_discussion/berlin_heritage_sites_wfs.png)
+![asd](images/berlin_heritage_sites_wfs.png)
 
 
 
@@ -386,7 +396,7 @@ XML/GML files are often structured as complex data models. Storing responses is 
 import xmltodict as xd
 import pprint 
 
-with open("responses/samples_for_discussion/my_wfs_response.gml", "r") as stored_wfs:
+with open("responses/my_wfs_response.gml", "r") as stored_wfs:
     wfs_text = stored_wfs.read()
     wfs_text_enc = wfs_text.encode('utf-8')
     my_dict = xd.parse(wfs_text_enc)
@@ -445,7 +455,7 @@ my_query = my_api.collection_items('flurstueck', gemaschl='055100', flur='55', f
     
     flurstueck
     Flurstück
-    {'interval': [['2008-05-20T12:10:43Z', '2023-09-08T04:24:02Z']], 'trs': 'http://www.opengis.net/def/uom/ISO-8601/0/Gregorian'} 
+    {'interval': [['2011-04-06T07:25:14Z', '2026-11-30T20:16:20Z']], 'trs': 'http://www.opengis.net/def/uom/ISO-8601/0/Gregorian'} 
     
 
 
@@ -495,57 +505,89 @@ cov = my_wcs.getCoverage(
 requested_coverage = cov.read()
 
 # Store the Capabilities document on to your computer
-with open("responses/samples_for_discussion/my_wcs_sample_query.png", "wb") as wcs_sample:
+with open("responses/my_wcs_sample_query.png", "wb") as wcs_sample:
         wcs_sample.write(requested_coverage)
         print ('File (' + wcs_sample.name + ') has been saved.')
 
 Image(cov.read())
 ```
 
-    OGC:WCS
-    1.0.0
-    Sentinel Hub WCS service - Murat Kendir
-    ['GetCapabilities', 'DescribeCoverage', 'GetCoverage'] 
-    
-    dict_keys(['AGRICULTURE', 'ARI1', 'ARI2', 'ATMOSPHERIC_PENETRATION', 'B01', 'B02', 'B03', 'B04', 'B05', 'B06', 'B07', 'B08', 'B09', 'B10', 'B11', 'B12', 'B8A', 'BAI', 'BATHYMETRIC', 'CHL_RED_EDGE', 'CRI1', 'CRI2', 'EVI', 'EVI2', 'FALSE_COLOR', 'FALSE_COLOR_URBAN', 'GEOLOGY', 'GRVI1', 'LAI_SAVI', 'MOISTURE_INDEX', 'MSAVI2', 'NBR_RAW', 'NDVI', 'NDVI_GRAY', 'NDVI_GREEN_GRAY', 'NDWI', 'PSRI', 'PSRI_NIR', 'RED_EDGE_NDVI', 'RE_NDWI', 'RGB_11_8_3', 'RGB_4_3_1', 'RGB_8_11_12', 'RGB_8_11_4', 'RGB_8_5_4', 'RGB_8_6_4', 'SAVI', 'SWIR', 'TRUE_COLOR']) 
-    
-    [{'nativeSrs': 'EPSG:3857', 'bbox': (-20037508.342789, -20037508.342789, 20037508.342789, 20037508.342789)}] 
-    
-    [{'type': 'Get', 'url': 'https://sh.dataspace.copernicus.eu/ogc/wcs/81ee4fd4-3ef6-4a0e-b2fd-054e6780f32d?'}]
-    File (responses/samples_for_discussion/my_wcs_sample_query.png) has been saved.
+
+    ---------------------------------------------------------------------------
+
+    HTTPError                                 Traceback (most recent call last)
+
+    Cell In[12], line 7
+          2 from IPython.display import Image
+          4 # <INSTANCE_ID> is the user token. Replace it with yours.
+          5 # Murat Kendirs token : 81ee4fd4-3ef6-4a0e-b2fd-054e6780f32d
+    ----> 7 my_wcs = wcs('https://sh.dataspace.copernicus.eu/ogc/wcs/<INSTANCE_ID>?')
+          9 print(my_wcs.identification.type)
+         10 print(my_wcs.identification.version)
 
 
+    File ~/gitpot/dist-gis-exercises/env-exr/lib/python3.12/site-packages/owslib/wcs.py:31, in WebCoverageService(url, version, xml, cookies, timeout, auth, headers)
+         29     reader = wcsBase.WCSCapabilitiesReader(auth=auth, headers=headers)
+         30     request = reader.capabilities_url(url)
+    ---> 31     xml = openURL(
+         32         request, cookies=cookies, timeout=timeout, auth=auth, headers=headers).read()
+         34 capabilities = etree.etree.fromstring(xml)
+         35 version = capabilities.get('version')
 
 
+    File ~/gitpot/dist-gis-exercises/env-exr/lib/python3.12/site-packages/owslib/util.py:213, in openURL(url_base, data, method, cookies, username, password, timeout, headers, verify, cert, auth)
+        210     raise ServiceException(req.text)
+        212 if req.status_code in [404, 500, 502, 503, 504]:    # add more if needed
+    --> 213     req.raise_for_status()
+        215 # check for service exceptions without the http header set
+        216 if 'Content-Type' in req.headers and \
+        217         req.headers['Content-Type'] in ['text/xml', 'application/xml', 'application/vnd.ogc.se_xml']:
+        218     # just in case 400 headers were not set, going to have to read the xml to see if it's an exception report.
 
-    
-![png](output_22_1.png)
-    
 
+    File ~/gitpot/dist-gis-exercises/env-exr/lib/python3.12/site-packages/requests/models.py:1024, in Response.raise_for_status(self)
+       1019     http_error_msg = (
+       1020         f"{self.status_code} Server Error: {reason} for url: {self.url}"
+       1021     )
+       1023 if http_error_msg:
+    -> 1024     raise HTTPError(http_error_msg, response=self)
+
+
+    HTTPError: 404 Client Error: Not Found for url: https://sh.dataspace.copernicus.eu/ogc/wcs/%3CINSTANCE_ID%3E?service=WCS&request=GetCapabilities
 
 
 ### Run Kartoza/Geoserver to experience publishing OGC web services
 
-> TIP: If you want to run the following bash script in the Windows CLI (Command Prompt), replace the “\” characters with “^”. These are escape characters used in CLIs to ignore the next character (in our example we used them to escape the usually invisible “newline” \n characters).
+> TIP: If you want to run the following bash script in the Windows CLI (Command Prompt), replace the `\` characters with `^`. These are escape characters used in CLIs to ignore the next character (in our example we used them to escape the usually invisible "newline" `\n` characters).
 
 ```bash
 docker run --interactive --tty \
 --publish 8080:8080 \
---volume "./shared_w_geoserver":"/home/murat/geodata"\
- -e GEOSERVER_ADMIN_USER=murat\
- -e GEOSERVER_ADMIN_PASSWORD=password\
- kartoza/geoserver
+--volume "./shared_w_geoserver":"/home/murat/geodata" \
+-e GEOSERVER_ADMIN_USER=murat \
+-e GEOSERVER_ADMIN_PASSWORD=password \
+kartoza/geoserver
 ```
+
+or use linearized version:
+
+```bash
+docker run --interactive --tty --publish 8080:8080 --volume "./shared_w_geoserver":"/home/murat/geodata" -e GEOSERVER_ADMIN_USER=murat -e GEOSERVER_ADMIN_PASSWORD=password kartoza/geoserver
+```
+
 **Description of the Bash Script** :
-- "**docker run --interactively --tty**"
-  - gives command to run a specific docker image interactively (without closing the interface)
-- "**--publish 8080:8080**"
-  - This option forwards the internal port "8080" to the current local machine (host machine).
-- **' --volume "./shared_w_geoserver":"/home/murat/geodata" '**
-  - This option used to share a folder between host machine and the docker container. The second directory is the one in the container.
-- "**-e GEOSERVER_ADMIN_USER=murat**"
-  - This option specifies an environmental variable, which will be used by geoserver during the initialization.
-- "**-e GEOSERVER_ADMIN_PASSWORD=password**"
-  - Similarly, sets the password as environmental variable for geoserver.
-- "**kartoza/geoserver**"
-  - is the name of the docker image. If you are not sure about the docker image, you can check it always by typing ```docker image list```.
+
+- `docker run --interactively --tty`
+    - gives command to run a specific docker image interactively (without closing the interface)
+- `--publish 8080:8080`
+    - This option forwards the internal port "8080" to the current local machine (host machine).
+- `--volume "./shared_w_geoserver":"/home/murat/geodata"`
+    - This option used to share a folder between host machine and the docker container. The second directory is the one in the container.
+- `-e GEOSERVER_ADMIN_USER=murat`
+    - This option specifies an environmental variable, which will be used by geoserver during the initialization.
+- `-e GEOSERVER_ADMIN_PASSWORD=password`
+    - Similarly, sets the password as environmental variable for geoserver.
+- `kartoza/geoserver`
+    - is the name of the docker image. If you are not sure about the docker image, you can check it always by typing ```docker image list```.
+
+

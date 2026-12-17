@@ -1,14 +1,19 @@
 # Exercise 5 - Virtualization and Containers, Cloud Computing
 
-<img align="right" width=100 height=190 src="../images/TUM_Logo_blau_rgb_p.png"/>
+<!--<img align="right" width=100 height=190 src="../../images/TUM_Logo_blau_rgb_p.png"/>-->
+<img align="right" width=100 height=190 src="https://digit40.edu.sot.tum.de/resources/tum-logo-h126.png"/>
 
 <blockquote>
 Munich Technical University / Chair of Geoinformatics <br> 
-Murat Kendir*, Jicang Zhu, Prof. Thomas Kolbe <br> 
-murat.kendir@tum.de
+Murat Kendir*, Prof. Thomas Kolbe <br> 
+<a mailto:"murat.kendir@tum.de">murat.kendir@tum.de</a>
 </blockquote>
 
-<div align="right" style="font-size:0.5em;">v. WiSe 2025-2026</div>
+<blockquote>
+<i>Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu</i>
+</blockquote>
+
+<div align="right" style="font-size:0.75em;">v. WiSe 2026-2027</div>
 
 ## Table of Contents
 
@@ -20,7 +25,7 @@ murat.kendir@tum.de
         - [1.2.2 Method 2: Use QGIS to test WMTS services](#122-method-2-use-qgis-to-test-wmts-services)
         - [1.2.3 Method 3: Use QGIS to test TMS service](#123-method-3-use-qgis-to-test-tms-service)
 - [2. Integrating Grafana Dashboard with the Tiled Map](#2-integrating-grafana-dashboard-with-the-tiled-map)
-    - [2.1 Find and check the online datasource](#2.1-find-and-check-the-online-datasource)
+    - [2.1 Find and check the online datasource](#21-find-and-check-the-online-datasource)
     - [2.2. Start Grafana Dashboard and add the XYZ base map](#22-start-grafana-dashboard-and-add-the-xyz-base-map)
     - [2.3. Connect to a specific dataset from SensorThings API](#23-connect-to-a-specific-dataset-from-sensorthings-api)
     - [2.4. Set up a data source to show on the map](#24-set-up-a-data-source-to-show-on-the-map)
@@ -107,13 +112,19 @@ kartoza/geoserver
 - At the bottom side of the Tile Caching tab, there will be the gridset options. Find the drop-down menu near the **Add grid subset** option and select the gridset noted before or the gridset you created.
 - Click to **save**.
 
-![2200 geoserver layer](../images/exr5/2200_geoserver_layer.png)
+![2200 geoserver layer](images/2200_geoserver_layer.png)
+
+*Adding a new Layer on GeoServer*
+
 
 ### 1.2. Test the Availability of WMTS TMS services with QGIS
 
 Since both service standards are commonly used tiled map services, multiple methods exist to test their availability.
 
-![2300 geoserver preview](../images/exr5/2300_geoserver_preview.png)
+![2300 geoserver preview](images/2300_geoserver_preview.png)
+
+*Preview the Datasets on GeoServer*
+
 
 #### 1.2.1 Method 1: Use the Geoserver Preview option
 
@@ -135,7 +146,9 @@ Since both service standards are commonly used tiled map services, multiple meth
 
 #### 1.2.3 Method 3: Use QGIS to test TMS service
 
-![2300 qgis with xyz](../images/exr5/2300_qgis_w_xyz.png)
+![2300 qgis with xyz](images/2300_qgis_w_xyz.png)
+
+*Testing the XYZ Layer on QGIS*
 
 - Go to the Welcome page of the Geoserver by clicking on the logo at the top left corner of the page. Find the **TMS** box and click on the available version number in the same box (The current version number for the TMS is **1.0.0**).
 - This link will forward the page to the default page of a TMS service, which shows all available gridsets and their links. Copy the link belonging to the correct gridset with the CRS EPSG:3857.
@@ -162,7 +175,9 @@ Usually, map-based JavaScript libraries support overlaying the map with WMS or W
 
 ### 2.2. Start Grafana Dashboard and add the XYZ base map
 
-![2410 grafana with xyz](../images/exr5/2410_grafana_w_xyz.png)
+![2410 grafana with xyz](images/2410_grafana_w_xyz.png)
+
+*Adding the XYZ Layer to Grafana*
 
 - Start a new docker container by typing:
 ```bash
@@ -185,7 +200,6 @@ grafana/grafana:latest
 - Click to **Layer Type** and select the **XYZ Tile Layer** option. This selection will add the default XYZ tile layer which is an ArcGIS service publicly available.
 - Copy and paste the XYZ service URL, which you already tested in the section 2.3.3
 
-![2410 grafana with xyz](../images/exr5/2410_grafana_w_xyz.png)
 
 ### 2.3. Connect to a specific dataset from SensorThings API
 
@@ -207,7 +221,10 @@ grafana/grafana:latest
 - [ ] Select "**Bar Chart**".
 - Click to **Apply** at top right corner of the page.
 
-![1800 grafana entrypoint](../images/exr5/1800_grafana_entrypoint.png)
+![1800 grafana entrypoint](images/1800_grafana_entrypoint.png)
+
+*Adding IoT data source using EntryPoint on Grafana*
+
 
 ### 2.4. Set up a data source to show on the map
 
@@ -224,7 +241,10 @@ grafana/grafana:latest
 - Go to the **Map Layers** tab on the right pane. Let the layer type as default "Markers" and change the **Location Mode** to "Coords". Then select the longitude/latitude or long/lat fields per each drop-down box.
 - Go to the top right corner of the map view and select the period as "**Last 2 Year**".
 
-![2420 grafana aio](../images/exr5/2420_grafana_aio.png)
+![2420 grafana aio](images/2420_grafana_aio.png)
+
+*Sensors' Locations on Grafana*
+
 
 ### 2.5. Customize the graph panel in Grafana
 
@@ -234,4 +254,7 @@ grafana/grafana:latest
 - A time interval selection button allows you to decrease or increase the time interval shown on the chart (in the upper right corner of the chart).
 - Another functional panel can be the "Transform Data" tab, which can transform existing data by applying some functions or queries.
 
-![1900 grafana graph](../images/exr5/1900_grafana_graph.png)
+![1900 grafana graph](images/1900_grafana_graph.png)
+
+*Graph Visualization of the Sensor Data*
+

@@ -26,19 +26,19 @@ Last Updated : WiSe 2026 - 2027
     - [Introduction to Python](intro_python/intro_python.md) 
     - [Spatial Data Infrastructures](sdis/sdis.md)
 - Exercise 3:
-    - [Basics of Web Mapping](basics_of_web_mapping.md)
-    - [Web Services & Web Mapping in 2D / 3D](web_mapping.md)
+    - [Basics of Web Mapping](basics_of_web_mapping/basics_of_web_mapping.md)
+    - [Web Services & Web Mapping in 2D / 3D](web_mapping/web_mapping.md)
 - Exercise 4:
-    - [Integration of Web Services & Virtualization](virtualization.md)
+    - [Integration of Web Services & Virtualization](virtualization/virtualization.md)
 
 ## Other Materials
 
-- [OGC Web Service Samples for Discussion](samples_for_discussion.md)
-- [OGC Services Sample Links](ogc_services_samples.md)
+- [OGC Web Service Samples for Discussion](service_samples/samples_for_discussion.md)
+- [OGC Services Sample Links](service_samples/ogc_services_samples.md)
 
 ## Local Installation Instructions
 
-- [Virtual Env.  on Windows devices with PIP*](install_w_pip_on_win.md)
-- [Virtual Env.  on Linux devices with PIP](install_w_pip_on_lnx.md)
+- [Virtual Env.  on Windows devices with PIP*](others/install_w_pip_on_win.md)
+- [Virtual Env.  on Linux devices with PIP](others/install_w_pip_on_lnx.md)
 
 *PIP : Python's native package management system, which can pull the packages from the [PYPI](https://pypi.org/) online repository.

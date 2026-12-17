@@ -1,14 +1,19 @@
-# Basics of Web Mapping based on JavaScript Libraries
+# Basics of Web Mapping
 
-<img align="right" width=100 height=190 src="../images/TUM_Logo_blau_rgb_p.png"/>
+<!--<img align="right" width=100 height=190 src="../../images/TUM_Logo_blau_rgb_p.png"/>-->
+<img align="right" width=100 height=190 src="https://digit40.edu.sot.tum.de/resources/tum-logo-h126.png"/>
 
 <blockquote>
 Munich Technical University / Chair of Geoinformatics <br> 
-Murat Kendir*, Rupal Srivastava, Prof. Thomas Kolbe <br> 
-murat.kendir@tum.de
+Murat Kendir*, Prof. Thomas Kolbe <br> 
+<a mailto:"murat.kendir@tum.de">murat.kendir@tum.de</a>
 </blockquote>
 
-<div align="right" style="font-size:0.5em;">v. WiSe 2026-2027</div>
+<blockquote>
+<i>Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu</i>
+</blockquote>
+
+<div align="right" style="font-size:0.75em;">v. WiSe 2026-2027</div>
 
 ## 0. Aim of the Document
 
@@ -23,7 +28,8 @@ murat.kendir@tum.de
 
 ### 1.1. Defining styles using HTML Element Attributes
 
-**[Demo 1a](raw_codes/basics_of_web_map/demo1a.html)**
+[Demo 1a](raw_codes/demo1a.html)
+
 ```html
 <title>My Web Page</title>
 <div align="center">
@@ -36,7 +42,8 @@ murat.kendir@tum.de
 
 ### 1.2. Defining styles using inline CSS
 
-**[Demo 1b](raw_codes/basics_of_web_map/demo1b.html)**
+[Demo 1b](raw_codes/demo1b.html)
+
 ```html
 <title>My Web Page</title>
 <style>
@@ -53,7 +60,8 @@ murat.kendir@tum.de
 
 ### 1.3. Referencing to HTML elements from CSS
 
-[Demo 1c](raw_codes/basics_of_web_map/demo1c.html)
+[Demo 1c](raw_codes/demo1c.html)
+
 ```html
 <title>My Web Page</title>
 <style>
@@ -70,7 +78,7 @@ murat.kendir@tum.de
 
 ### 1.4. Referencing to HTML elements from CSS (Priority of IDs and Classes)
 
-[Demo 1d](raw_codes/basics_of_web_map/demo1d.html)
+[Demo 1d](raw_codes/demo1d.html)
 
 ```html
 <title>My Web Page</title>
@@ -89,7 +97,7 @@ murat.kendir@tum.de
 
 ### 1.5. Importing Styles from the external CSS files
 
-[Demo 1e](raw_codes/basics_of_web_map/demo1e.html)
+[Demo 1e](raw_codes/demo1e.html)
 
 ```html
 <title>My Web Page</title>
@@ -106,7 +114,7 @@ murat.kendir@tum.de
 
 ### 1.6. Importing Styles from any CSS source on the Internet
 
-[Demo 1f](raw_codes/basics_of_web_map/demo1f.html)
+[Demo 1f](raw_codes/demo1f.html)
 
 ```html
 <title>My Web Page</title>
@@ -133,7 +141,7 @@ An Example: **ThreeJS**
 - Implemented into QGIS to use as 3D Visualizer
   - accessible through **View > 3D Map Views**
 
-[Demo 2a](raw_codes/basics_of_web_map/demo2a.html)
+[Demo 2a](raw_codes/demo2a.html)
 
 ## 3. Web Map with OpenLayers (OL)
 
@@ -142,7 +150,7 @@ An Example: **ThreeJS**
 
 ### 3.1. Visualizing a Simple Map with OL
 
-[Demo3a](raw_codes/basics_of_web_map/demo3a.html)
+[Demo3a](raw_codes/demo3a.html)
 
 ```html
 <html>
@@ -190,21 +198,25 @@ var map = new ol.Map({
 - After finding the target element, you can print the content with ```console.log(map.targetElement_)```
 - Search for the target, layers and view elements.
 
-![console_dir](images/basics_of_web_map/console_dir_map.png)
+![console_dir](images/console_dir_map.png)
+
+*Console Log - Dir Command*
 
 - Try to find the specified map center coordinates ```console.dir(map)```
 - Check ```console.log(map.viewPropertyListenerKey_.target.values_)```
 
-![console_dir_view](images/basics_of_web_map/console_dir_map_view_elem.png)
+![console_dir_view](images/console_dir_map_view_elem.png)
+
+*Console Log - Inspecting the Map Element with Dir Command*
 
 
 ### 3.4. A Simplified Diagram showing the Process of Demo3a (HTML+CSS+OpenLayers)
 
 Here, you can find a simplified diagram that shows the parsing process of the web browser. Only the simple demo file (demo3a.html) and the related JavaScript and CSS files have been considered. If you are interesting with a full-representation of the browser's parsing process in the example file, you can visit the additional link (Extended Version shown as UML Sequence Diagram) given below.
 
-![Simplified HTML parsing process with OpenLayers and CSS](images/basics_of_web_map/openlayers_simplified_process_v3.drawio.png)
+![Simplified HTML parsing process with OpenLayers and CSS](images/openlayers_simplified_process_v3.drawio.png)
 
-[Extended Version shown as UML Sequence Diagram- Simplified HTML parsing process with OpenLayers and CSS](images/basics_of_web_map/openlayers_simplified_process_v3_extended.png)
+[Extended Version shown as UML Sequence Diagram- Simplified HTML parsing process with OpenLayers and CSS](images/openlayers_simplified_process_v3_extended.png)
 
 ## 4. Coordinate Reference System (CRS)
 
@@ -212,7 +224,10 @@ Here, you can find a simplified diagram that shows the parsing process of the we
 - Check ```console.log(map.viewPropertyListenerKey_.target.projection_)```
 - Search with the EPSG code on [epsg.io](https://epsg.io) to learn more about it.
 
-![console_dir_view](images/basics_of_web_map/console_dir_map_crs.png)
+![console_dir_view](images/console_dir_map_crs.png)
+
+*Console Log - Inspecting the CRS*
+
 
 ### 4.1. How about the Zoom Level?
 
@@ -223,12 +238,14 @@ Here, you can find a simplified diagram that shows the parsing process of the we
   - Set the CRS as **EPSG:3857 (Pseudo-Mercator)** in Map Properties
   - Search for "**Zoom Level**" and/or "**Layer Tiles Mapcanvas**" in Plugins Manager
 
-![console_dir_view](images/basics_of_web_map/ol_zoom_level.png)
+![console_dir_view](images/ol_zoom_level.png)
+
+*QGIS - Finding the Zoom Level on XYZ / TMS-based Tile Service*
 
 
 ### 4.2. Get the current zoom level and write to an HTML element
 
-[Demo4c](raw_codes/basics_of_web_map/demo4c.html)
+[Demo4c](raw_codes/demo4c.html)
 
 ```javascript
 function onZoomEnd(evt) {
@@ -246,7 +263,7 @@ map.on('moveend', onZoomEnd);
 
 Question : Which one is a correct definition for a WMS service in OpenLayers?
 
-[Demo5a](raw_codes/basics_of_web_map/demo5a.html)
+[Demo5a](raw_codes/demo5a.html)
 
 **A**
 ```javascript
@@ -272,11 +289,14 @@ Method 1: Check the debugger tool in (Web) Developer Tool.
 
 Method 2: Check the documentation of the used library (e.g. [OpenLayers API Doc of the version 7.5.2](https://openlayers.org/en/v7.5.2/apidoc/) ).
 
-![firefox_debugger](images/basics_of_web_map/ol_imported_modules.png)
+![firefox_debugger](images/ol_imported_modules.png)
+
+*Imported Modules in OpenLayers*
+
 
 ### 5.2. How to get feature info?
 
-[Demo5c](raw_codes/basics_of_web_map/demo5c.html)
+[Demo5c](raw_codes/demo5c.html)
 
 - Check the GetFeatureInfo operation's documentation: [GeoServer WMS Doc - GetFeatureInfo](https://docs.geoserver.org/latest/en/user/services/wms/reference.html#getfeatureinfo)
 
@@ -300,7 +320,7 @@ map.on('singleclick', function (evt) {
 
 ### 5.3. Display the feature information in a HTML element
 
-[Demo5c](raw_codes/basics_of_web_map/demo5c.html)
+[Demo5c](raw_codes/demo5c.html)
 
 - If you are not familiar with some JavaScript functions or classes like 'let', 'const', 'Promise', check the documents for the 2015 JavaScript version (aka ECMAScript 6/ES6):
   - [New Features in JavaScript 2015 (EcmaScript 6)](https://www.w3schools.com/Js/js_es6.asp)
@@ -363,7 +383,7 @@ const my_wmts = new ol.layer.Tile({
 
 - Also check the EPSG:3857 (Pseudo-Mercator) extents : [EPSG.io](https://epsg.io/3857)
 
-[Demo6a](raw_codes/basics_of_web_map/demo6a.html)
+[Demo6a](raw_codes/demo6a.html)
 
 ```javascript
 const projection = ol.proj.get('EPSG:3857');
@@ -382,7 +402,7 @@ for (let z = 0; z < 19; ++z) {
 
 ### 6.2. Implementing the resolution and MatrixSet IDs with openlayers WMTS request
 
-[Demo6a](raw_codes/basics_of_web_map/demo6a.html)
+[Demo6a](raw_codes/demo6a.html)
 
 ```javascript
 const my_wmts = new ol.layer.Tile({
@@ -434,7 +454,7 @@ const my_wmts = new ol.layer.Tile({
 
 ### 7.1. Converting local JS file references to cloud repository references
 
-[Cesium with online repositories (demo7b.html)](raw_codes/basics_of_web_map/demo7b.html)
+[Cesium with online repositories (demo7b.html)](raw_codes/demo7b.html)
 
 - Usually online JS repositories provided in the documentation page of the library.
   - However, you can also check some known JS repositories such as [cdnjs](https://cdnjs.com), [jsdelivery](https://www.jsdelivr.com) etc.
@@ -466,7 +486,7 @@ const my_wmts = new ol.layer.Tile({
 
 - Unlike 2D maps, 3D map environments need a camera object so that a scene selected on the map can be presented to the end user.
 
-[Cesium with camera initialization (demo7c.html)](raw_codes/basics_of_web_map/demo7c.html)
+[Cesium with camera initialization (demo7c.html)](raw_codes/demo7c.html)
 
 ```javascript
 // Fly the camera to Munich at the given longitude, latitude, and height.
@@ -481,8 +501,8 @@ const my_wmts = new ol.layer.Tile({
 
 ### 7.3. What is "Cartesian3"?
 
-![Geographic Coordinates](images/basics_of_web_map/geo_coord.gif)
-![Cartesian 3D Coordinates](images/basics_of_web_map/cartesian_coord.gif)
+![Geographic Coordinates](images/geo_coord.gif)
+![Cartesian 3D Coordinates](images/cartesian_coord.gif)
 
 - Images taken from [https://kartoweb.itc.nl/geometrics/Coordinate%20systems/coordsys.html](https://kartoweb.itc.nl/geometrics/Coordinate%20systems/coordsys.html)
 
@@ -494,7 +514,7 @@ const my_wmts = new ol.layer.Tile({
 
 - This is the basic 2D tiling mechanism that used to overlay 2D maps and terrain files.
 
-[Cesium with viewer Inspector (demo7d.html)](raw_codes/basics_of_web_map/demo7d.html)
+[Cesium with viewer Inspector (demo7d.html)](raw_codes/demo7d.html)
 
 ### 7.5. How to add WMS service to the Cesium
 
@@ -502,7 +522,7 @@ const my_wmts = new ol.layer.Tile({
 
 - Check the Capabilities of a found WMS service: [München Bezirksteil](https://geoportal.muenchen.de/geoserver/gsm_wfs/vablock_bezirksteil/ows?service=WMS&version=1.3.0&request=GetCapabilities)
 
-[Cesium with WMS service (demo7f.html)](raw_codes/basics_of_web_map/demo7f.html)
+[Cesium with WMS service (demo7f.html)](raw_codes/demo7f.html)
 
 ```javascript
 // Add the main URL of WMS service
@@ -524,7 +544,7 @@ viewer.imageryLayers.addImageryProvider(geoWmsLayer);
 
 ### 7.6. How to add default world terrain using Cesium Ion token
 
-[Cesium with Terrain (demo7g.html)](raw_codes/basics_of_web_map/demo7g.html)
+[Cesium with Terrain (demo7g.html)](raw_codes/demo7g.html)
 
 - Create an account on Cesium Ion and generate a token specifically reserved for an application or limited in time.
 - Add to the beginning of your CesiumJS code.
@@ -548,7 +568,7 @@ viewer.scene.setTerrain(
 
 ## 8. 3D Tiles
 
-[Cesium with 3D Tiles (demo8a.html)](raw_codes/basics_of_web_map/demo8a.html)
+[Cesium with 3D Tiles (demo8a.html)](raw_codes/demo8a.html)
 
 - Add the main JSON link of the 3DTiles to Cesium 
   - e.g. [BaseMap.de - LOD2 Buildings](https://basemap.de/produkte-und-dienste/3d/)
@@ -593,7 +613,7 @@ color : {
 
 ### 8.1. Enable Cesium 3DTiles Inspector
 
-[Cesium with 3D Tiles and Inspector (demo8b.html)](raw_codes/basics_of_web_map/demo8b.html)
+[Cesium with 3D Tiles and Inspector (demo8b.html)](raw_codes/demo8b.html)
 
 ```javascript
 viewer.extend(Cesium.viewerCesium3DTilesInspectorMixin);
