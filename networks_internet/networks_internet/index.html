@@ -1,0 +1,1525 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://muratkendir.github.io/dist-gis-exercises/networks_internet/networks_internet/">
+      
+      
+        <link rel="prev" href="../../distributed_systems/distributed_systems/">
+      
+      
+        <link rel="next" href="../../docker_usage/docker_usage/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.22">
+    
+    
+      
+        <title>Networks & Internet - Distributed GIS & Cloud Computing - Exercises</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.84d31ad4.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#exercise-computer-networks-internet" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Distributed GIS &amp; Cloud Computing - Exercises" class="md-header__button md-logo" aria-label="Distributed GIS & Cloud Computing - Exercises" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Distributed GIS & Cloud Computing - Exercises
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Networks & Internet
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/muratkendir/dist-gis-exercises/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Distributed GIS &amp; Cloud Computing - Exercises" class="md-nav__button md-logo" aria-label="Distributed GIS & Cloud Computing - Exercises" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Distributed GIS & Cloud Computing - Exercises
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/muratkendir/dist-gis-exercises/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Exercise 1
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Exercise 1
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../distributed_systems/distributed_systems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Distributed Systems
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Networks & Internet
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Networks & Internet
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#table-of-contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      Table of Contents
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-examining-the-network-and-the-internet-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Examining the Network and the Internet Infrastructure
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Examining the Network and the Internet Infrastructure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-ip-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1. IP Addresses
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1. IP Addresses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-local-ip-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.1. Local IP Address
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-global-ip-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.2. Global IP Address
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-how-to-reveal-an-ip-address-of-a-web-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.3. How to reveal an IP address of a web source?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#114-checking-other-dns-records-of-a-domain" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.4. Checking other DNS records of a domain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dns-record-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      DNS Record Types
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ping-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Ping Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-background-information-about-the-current-internet-infrastructure-optional-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Background Information about the Current Internet Infrastructure (Optional Step)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-dig-command-on-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Dig Command (on Linux)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-traceroute-command-available-on-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Traceroute Command (available on Linux)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-nc-netcat-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. nc (netcat) Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-curl-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. curl Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-exercise-why-cant-i-access-a-website" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Exercise: Why Can’t I Access a Website?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Exercise 2
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Exercise 2
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../docker_usage/docker_usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Docker Usage
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../intro_python/intro_python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introduction to Python
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sdis/sdis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Spatial Data Infrastructures
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Exercise 3
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Exercise 3
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics_of_web_mapping/basics_of_web_mapping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics of Web Mapping
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../web_mapping/web_mapping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Web Services & Web Mapping in 2D / 3D
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Exercise 4
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Exercise 4
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../virtualization/virtualization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Integration of Web Services & Virtualization
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    OGC Service Samples
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            OGC Service Samples
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../service_samples/ogc_services_samples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    OGC Web Service Samples
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../service_samples/samples_for_discussion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Samples for Discussion
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Virtual Env. Installation
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Virtual Env. Installation
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../others/install_w_pip_on_win/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Windows w PIP
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../others/install_w_pip_on_lnx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Linux w PIP
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#table-of-contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      Table of Contents
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-examining-the-network-and-the-internet-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Examining the Network and the Internet Infrastructure
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Examining the Network and the Internet Infrastructure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-ip-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1. IP Addresses
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1. IP Addresses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-local-ip-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.1. Local IP Address
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-global-ip-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.2. Global IP Address
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-how-to-reveal-an-ip-address-of-a-web-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.3. How to reveal an IP address of a web source?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#114-checking-other-dns-records-of-a-domain" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1.4. Checking other DNS records of a domain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dns-record-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      DNS Record Types
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ping-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Ping Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-background-information-about-the-current-internet-infrastructure-optional-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Background Information about the Current Internet Infrastructure (Optional Step)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-dig-command-on-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Dig Command (on Linux)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-traceroute-command-available-on-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Traceroute Command (available on Linux)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-nc-netcat-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. nc (netcat) Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-curl-command" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. curl Command
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-exercise-why-cant-i-access-a-website" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Exercise: Why Can’t I Access a Website?
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="exercise-computer-networks-internet">Exercise - Computer Networks &amp; Internet</h1>
+<!--<img align="right" width=100 height=190 src="../../images/TUM_Logo_blau_rgb_p.png"/>-->
+<p><img align="right" width=100 height=190 src="https://digit40.edu.sot.tum.de/resources/tum-logo-h126.png"/></p>
+<blockquote>
+Munich Technical University / Chair of Geoinformatics <br> 
+Murat Kendir*, Prof. Thomas Kolbe <br> 
+<a mailto:"murat.kendir@tum.de">murat.kendir@tum.de</a>
+</blockquote>
+
+<blockquote>
+<i>Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu</i>
+</blockquote>
+
+<div align="right" style="font-size:0.75em;">v. WiSe 2026-2027</div>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span> <span class="nn">iplantuml</span>
+</code></pre></div>
+<h2 id="table-of-contents">Table of Contents</h2>
+<ul>
+<li><a href="#1-examining-the-network-and-the-internet-infrastructure">1. Examining the Network and the Internet Infrastructure</a><ul>
+<li><a href="#11-ip-addresses">1.1. IP Addresses</a><ul>
+<li><a href="#111-local-ip-address">1.1.1. Local IP Adress</a></li>
+<li><a href="#112-global-ip-address">1.1.2. Global IP Adress</a></li>
+<li><a href="#113-how-to-reveal-an-ip-address-of-a-web-source">1.1.3. How to reveal an IP address of a web source?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#2-ping-command">2. Ping Command</a></li>
+<li><a href="#3-background-information-about-the-current-internet-infrastructure-optional-step">3. Background Information about the Current Internet Infrastructure (Optional Step)</a></li>
+<li><a href="#4-dig-command-on-linux">4. Dig Command (on Linux)</a></li>
+<li><a href="#5-traceroute-command-available-on-linux">5. Traceroute Command (available on Linux)</a></li>
+<li><a href="#6-nc-netcat-command">6. nc (netcat) Command</a></li>
+<li><a href="#7-curl-command">7. curl Command</a></li>
+<li><a href="#8-exercise-why-cant-i-access-a-website">8. Exercise: Why Can’t I Access a Website?</a></li>
+</ul>
+<h2 id="1-examining-the-network-and-the-internet-infrastructure">1. Examining the Network and the Internet Infrastructure</h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="o">%%</span><span class="n">plantuml</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nd">@startuml</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">cloud</span> <span class="s2">&quot;School Network&quot;</span> <span class="p">{</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>  <span class="n">node</span> <span class="s2">&quot;Computer-1&quot;</span> <span class="k">as</span> <span class="n">computer1</span> <span class="p">{</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">node</span> <span class="s2">&quot;Virtual Machine 1&quot;</span> <span class="p">{</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>      <span class="n">artifact</span> <span class="s2">&quot;Sub-Local IP Address 1&quot;</span> <span class="k">as</span> <span class="n">add11</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="p">}</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">artifact</span> <span class="s2">&quot;Local IP Address 1&quot;</span> <span class="k">as</span> <span class="n">add1</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>  <span class="p">}</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="p">}</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="n">node</span> <span class="s2">&quot;Router / Gateway&quot;</span> <span class="k">as</span> <span class="n">edge</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">node</span> <span class="s2">&quot;Internet Service Provider (ISP)&quot;</span> <span class="k">as</span> <span class="n">isp</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="n">add1</span> <span class="o">-&gt;</span> <span class="n">edge</span> <span class="p">:</span> <span class="n">Local</span> <span class="n">IP</span> <span class="n">Address</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="n">add11</span> <span class="o">.&gt;</span> <span class="n">add1</span> <span class="p">:</span> <span class="n">Port</span> <span class="n">Forwarding</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="n">edge</span> <span class="o">-&gt;</span> <span class="n">isp</span> <span class="p">:</span> <span class="n">Global</span> <span class="n">IP</span> <span class="n">Address</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="nd">@enduml</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>Writing output for /home/murat/gitpot/dist-gis-exercises/docs/3d89ab5c-ad64-4916-a454-d8ef6911890b.uml to 3d89ab5c-ad64-4916-a454-d8ef6911890b.svg
+</code></pre></div>
+<p><img alt="svg" src="../output_5_1.svg" /></p>
+<h3 id="11-ip-addresses">1.1. IP Addresses</h3>
+<h4 id="111-local-ip-address">1.1.1. Local IP Address</h4>
+<blockquote>
+<p>The following steps explain how to reveal IP addresses using command-line based applications. This means you need to run a Command Line Interface (CLI) tool to execute them. Traditionally, CLI tools are called <strong>“Command Prompt”</strong> (or CMD) on Windows systems and <strong>“Terminal”</strong> on Unix-based systems.</p>
+<p>The name of the Command Prompt application is called <strong>“EinGabeAufForderung”</strong> on Windows computers with German as the system language.</p>
+<p>As an alternative for CMD, you can also use <strong>Powershell</strong> CLI tool in Windows computers.</p>
+</blockquote>
+<p>In Windows Systems, it is possible to reveal out the IP addresses (both of v4 and v6) with the <strong>ipconfig</strong> command</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>ipconfig<span class="w"> </span>/all
+</code></pre></div>
+<p>In Linux-based Systems, you can use multiple commands such as <strong>ip</strong>, <strong>ifconfig</strong> etc.</p>
+<p>On Linux-based Systems, inet stands for Ipv4， inet6 stands for Ipv6.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>ifconfig<span class="w"> </span>&lt;INTERFACE-NAME&gt;
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>ip<span class="w"> </span>address<span class="w"> </span>show
+</code></pre></div>
+<p>You can view the gateway address — the entry/exit point between networks, typically managed by the router — using the <code>ip route</code> command. Entries containing the <code>dhcp</code> flag indicate your local machine's gateway address.</p>
+<p><img alt="The Level of the IP Adresses in Internet Protocol Suite" src="../images/internet_protocol_suite.png" /></p>
+<p><em>The Level of the IP Adresses in Internet Protocol Suite</em></p>
+<p><img alt="IPv4 and IPv6 addresses are exposed in the CMD tool" src="../images/windows_cmd_ip4.png" /></p>
+<p><em>IPv4 and IPv6 addresses are exposed in the CMD tool</em></p>
+<h4 id="112-global-ip-address">1.1.2. Global IP Address</h4>
+<p>There are many methods for revealing a computer network's global IP address. This IP address is usually automatically assigned to users by their ISP company. In some cases, users may prefer not to change their global IP addresses. In this case, they can request <em>static IP addresses</em> from their ISP.</p>
+<p>Method 1: Using a web site</p>
+<ul>
+<li><a href="https://whatismyipaddress.com/">whatismyipaddress.com</a></li>
+<li><a href="https://www.myip.com/">myip.com</a></li>
+<li><a href="https://www.geolocation.com/">geolocation.com ( includes Location Information)</a></li>
+<li><a href="https://duckduckgo.com/?&amp;q=my+ip">duckduckgo.com/?&amp;q=my+ip (via Search Engine)</a></li>
+</ul>
+<p>Method 2: Accessing to router interface</p>
+<p><img alt="The global IP address displayed in the “Status” section of the router's web interface" src="../images/router_interface.png" /></p>
+<p><em>The global IP address displayed in the “Status” section of the router's web interface</em></p>
+<p>Method 3: Sending a request to an API</p>
+<p>Windows Powershell Command:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="o">(</span>Invoke-WebRequest<span class="w"> </span><span class="s2">&quot;http://ifconfig.me/ip&quot;</span><span class="o">)</span>.Content.Trim<span class="o">()</span>
+</code></pre></div></p>
+<p><img alt="sending a request to ifconfig.me/ip API in Powershell" src="../images/windows_powershell_external_ip.png" /></p>
+<p><em>sending a request to ifconfig.me/ip API in Powershell</em></p>
+<p>Linux Terminal Command:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>curl<span class="w"> </span>ifconfig.me/ip
+</code></pre></div></p>
+<p>Via "NSLookUp":
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>nslookup<span class="w"> </span>myip.opendns.com.<span class="w"> </span>reseolver1.opendns.com
+</code></pre></div></p>
+<blockquote>
+<p>TIP: If your Unix-based system cannot run the nslookup or ifconfig commands, you can search for and install the “net-tools” package in your system's default application repository. For example, on Ubuntu, it can be installed with the command <code>sudo apt install net-tools</code></p>
+</blockquote>
+<h4 id="113-how-to-reveal-an-ip-address-of-a-web-source">1.1.3. How to reveal an IP address of a web source?</h4>
+<p><strong>NSLookup</strong> is a tool that can be used to query a server's DNS records. By default, this tool checks the A-type DNS record. However, there are other types of DNS records that can be queried using the same tool.</p>
+<p><img alt="Different DNS record types listed in a DNS record management system" src="../images/dns_records_sample.png" /></p>
+<p><em>Different DNS record types listed in a DNS record management system</em></p>
+<p>If not restricted for security purposes, it is possible to resolve the IP address of web servers that provide certain services through domain(s). For this purpose, "nslookup" or some web applications (such as <a href="https://mxtoolbox.com/supertool.aspx">mxtoolbox.com</a>, <a href="https://www.nslookup.io">nslookup.io</a>) can be used. </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>nslookup<span class="w"> </span>geodienste.hamburg.de
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Copy the IP adress of the web server and by using the command above and paste into address bar of your browser.<ul>
+<li>What is the result?</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>TIP : If you query an IP address directly using the nslookup command, it performs a <strong>reverse lookup</strong> by querying the in-addr.arpa (IPv4) or ip6.arpa (IPv6) zone. If a PTR record exists for that address, the command returns the domain name mapped to the IP.</p>
+</blockquote>
+<h4 id="114-checking-other-dns-records-of-a-domain">1.1.4. Checking other DNS records of a domain</h4>
+<p>You can set the <strong>type</strong> option to expose out other DNS record types (A, AAA, CNAME, MX, NS, SOA):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>nslookup<span class="w"> </span>-type<span class="o">=</span>mx<span class="w"> </span>www.asg.ed.tum.de
+</code></pre></div>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Visit the page <a href="https://mxtoolbox.com">mxtoolbox.com</a> or <a href="https://dnstools.ch">dnstools.ch</a> website to query DNS
+records for the same domain.</li>
+</ul>
+<h4 id="dns-record-types">DNS Record Types</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Record Type</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Maps a domain name to an IPv4 address.</td>
+</tr>
+<tr>
+<td>AAAA</td>
+<td>Maps a domain name to an IPv6 address.</td>
+</tr>
+<tr>
+<td>CNAME</td>
+<td>Creates an alias that points one domain name to another canonical domain name.</td>
+</tr>
+<tr>
+<td>MX</td>
+<td>Specifies the mail servers responsible for receiving email for a domain.</td>
+</tr>
+<tr>
+<td>NS</td>
+<td>Specifies the authoritative name servers for a domain or DNS zone.</td>
+</tr>
+<tr>
+<td>SOA</td>
+<td>Contains administrative information about a DNS zone, including the primary name server, administrator contact, serial number, and timing parameters.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-ping-command">2. Ping Command</h2>
+<p>The <strong>“Ping”</strong> command can be used to measure network performance between the request and the web resource. Keep in mind that the purpose of the web resource may cause differences in the results. In addition, the location of the request may also affect the result. (For example, querying a web resource located in China from Frankfurt does not mean that the same web resource will return the same result in China.)</p>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Type “ping -n amazon.DOMAIN_SUFFIX” for different countries that may be near or far from the current country. (For Exp. COM / DE / AU / NZ / CN ) <ul>
+<li><code>ping -c 3 mit.edu</code> (using a CDN which serves sources from Germany)</li>
+<li><code>ping -c 3 stanford.edu</code> (located in USA)</li>
+<li><code>ping -c 3 www.tsinghua.edu.cn</code> (located in China)</li>
+<li><code>ping -c 3 sydney.edu.au</code> (located in Australia)</li>
+<li><code>ping -c 3 www.u-tokyo.ac.jp</code> (located in Japan)</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>TIP: "Count" option named as "Number" in the Windows version of the ping command. Use "-n" option instead of "-c" in Windows computers.</p>
+<p>TIP: In a unix-based system, you can use geoiplookup to resolve the location of the web resources.</p>
+</blockquote>
+<h2 id="3-background-information-about-the-current-internet-infrastructure-optional-step">3. Background Information about the Current Internet Infrastructure (Optional Step)</h2>
+<p>If you would like to learn more about the current internet infrastructure, you can visit the following websites or follow the instructions below.</p>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Global Internet Map (2022): <a href="https://global-internet-map-2022.telegeography.com/">telegeography</a></li>
+<li class="task-list-item"><input type="checkbox"/> 40 Maps that Explain Internet (Vox, 2014) : <a href="https://www.vox.com/a/internet-maps">vox.com/a/internet-maps</a></li>
+<li class="task-list-item"><input type="checkbox"/> Map of the Submarine Cables (2025) : <a href="https://www.submarinecablemap.com/">submarinecablemap.com</a></li>
+<li class="task-list-item"><input type="checkbox"/> Check the Cloud Service Reachability with "cloudping" online tool:<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Visit and make ping test for any cloud service provider <a href="https://www.cloudping.cloud/">cloudping.cloud</a></li>
+<li class="task-list-item"><input type="checkbox"/> Use a VPN browser extension to spoof your location as another country and try the ping test again.</li>
+</ul>
+</li>
+</ul>
+<h2 id="4-dig-command-on-linux">4. Dig Command (on Linux)</h2>
+<blockquote>
+<p>If your Unix-based system does not have the <strong>"dig"</strong> program, you can install it by installing the <strong>"dnsutils"</strong> program.</p>
+</blockquote>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Type <code>dig &lt;WEB_DOMAIN&gt;</code> to resolve the DNS records of the given domain.<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Copy the IP address shown as the target machine for the "A" type DNS record.</li>
+</ul>
+</li>
+<li class="task-list-item"><input type="checkbox"/> Type <code>dig +answer -x &lt;COPIED_IP_ADDRESS&gt;</code> to perform a reverse lookup.</li>
+<li class="task-list-item"><input type="checkbox"/> If you have a web domain name, you can compare the previous results with the records accessible from your domain name management system. (For exp. go to Domains &gt; DNS-Records in GoDaddy web site)</li>
+<li class="task-list-item"><input type="checkbox"/> Alternatively, you can visit <a href="https://dnschecker.org/all-tools.php#dnsTool">dnschecker.org</a> and query for the same web sites using "DNS-Lookup" tool.</li>
+</ul>
+<p><img alt="IPv4 and IPv6 addresses are exposed in the CMD tool" src="../images/sequence_diagram_for_domain_resolving.png" /></p>
+<p><em>Source: https://w3.cs.jmu.edu/kirkpams/OpenCSF/Books/csf/html/UDPSockets.html</em></p>
+<h2 id="5-traceroute-command-available-on-linux">5. Traceroute Command (available on Linux)</h2>
+<p>To expose the "hops" while you request any source from internet, you can use "traceroute" command. Traceroute is a standalone application that can be installed with command <code>sudo apt install traceroute</code>. Another option is using dig with "+trace" argument (For exp. <code>dig &lt;WEB_DOMAIN&gt; +trace</code>). Note that the location of the person making the request plays an important role in the route of the hops that appear as a result of the traceroute query.</p>
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Find a web domain name whose server is located in Germany and try the traceroute command with it.<ul>
+<li>Sample : <code>traceroute tum.de</code> or <code>dig tum.de +trace</code></li>
+</ul>
+</li>
+<li class="task-list-item"><input type="checkbox"/> Find a web domain name whose server is located in far country and try traceroute command on it.<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Alternatively, you can spoof your location using VPN browser extension and run the traceoute command.</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>TIP: If you cannot run the traceroute or dig command on your Linux machine, you can use the tracing tools available on the online network tool sites mentioned earlier.</p>
+</blockquote>
+<p><img alt="A simplified Computer Network Diagram showing how the traceroute command works" src="../images/how_traceroute_works.png" /></p>
+<p><em>A simplified Computer Network Diagram showing how the traceroute command works</em></p>
+<h2 id="6-nc-netcat-command">6. nc (netcat) Command</h2>
+<p>nc (netcat) is a versatile command-line tool on Linux for establishing network connections and exchanging data between machines. It provides raw data streams over TCP or UDP. Its most basic use is connecting to a specific IP address and port:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>nc<span class="w"> </span><span class="m">192</span>.168.1.10<span class="w"> </span><span class="m">80</span>
+</code></pre></div>
+<p>This command opens a TCP connection to port 80 on the target machine; everything you type from the keyboard is sent to the remote side, and incoming responses are printed to your terminal. You can switch to server mode with the <code>-l</code> (listen) flag, use <code>-v</code> for verbose output, and <code>-z</code> for port scanning. For a UDP connection, add the -u flag:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>nc<span class="w"> </span>-u<span class="w"> </span><span class="m">192</span>.168.1.10<span class="w"> </span><span class="m">53</span>
+</code></pre></div>
+<p>In practice, <code>nc</code> serves many purposes: testing whether a port is open, setting up a simple chat server/client, transferring files (<code>nc -l 1234 &gt; file.txt</code> on the receiver, <code>nc 192.168.254.254 1234 &lt; file.txt</code> on the sender), and even running commands on a remote machine.</p>
+<h2 id="7-curl-command">7. curl Command</h2>
+<p>curl is a command-line tool for sending requests to servers and transferring data over protocols such as HTTP and HTTPS. It is commonly used to test APIs, inspect server responses, and download files.</p>
+<p>GET example — retrieves data from a server:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>curl<span class="w"> </span>https://api.example.com/users/1
+</code></pre></div>
+<p>POST example — sends data to a server:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>curl<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>https://api.example.com/users<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">  </span>-H<span class="w"> </span><span class="s2">&quot;Content-Type: application/json&quot;</span><span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">  </span>-d<span class="w"> </span><span class="s1">&#39;{&quot;name&quot;: &quot;Alice&quot;, &quot;email&quot;: &quot;alice@example.com&quot;}&#39;</span>
+</code></pre></div>
+<p><img alt="Curl command used to get a specific tile image from web map server" src="../images/curl_get_sample.png" /></p>
+<p><em>Curl command used to get a specific tile image from web map server</em></p>
+<p><img alt="Curl command used to post metadata of a movie to a web server" src="../images/curl_post_sample.png" /></p>
+<p><em>Curl command used to post metadata of a movie to a web server</em></p>
+<h2 id="8-exercise-why-cant-i-access-a-website">8. Exercise: Why Can’t I Access a Website?</h2>
+<p><strong>Objective: Diagnose a website connectivity problem step by step.</strong></p>
+<p>Use any web site (assume as example.com) as the target website. Run the following commands, record their outputs, and answer the question for each step.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Step</strong></th>
+<th><strong>Command</strong></th>
+<th><strong>What to check</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ip addr</td>
+<td>Does your device have a valid IP address?</td>
+</tr>
+<tr>
+<td>2</td>
+<td>ip route</td>
+<td>Is a default gateway configured? Note its IP address.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>ping <gateway></td>
+<td>Can you reach the local gateway?</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ping 1.1.1.1</td>
+<td>Can you reach the internet using an IP address?</td>
+</tr>
+<tr>
+<td>5</td>
+<td>dig example.com</td>
+<td>Does DNS return an IP address for the website?</td>
+</tr>
+<tr>
+<td>6</td>
+<td>nc -vz example.com 443</td>
+<td>Is the website’s HTTPS port reachable?</td>
+</tr>
+<tr>
+<td>7</td>
+<td>curl -v https://example.com</td>
+<td>Do the TLS connection and HTTP request succeed? Note any errors or status codes.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>traceroute example.com</td>
+<td>Where does the network path stop or show unusual delays?</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+    
+  </body>
+</html>
