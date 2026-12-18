@@ -7,6 +7,8 @@ pdf_documents
 # ignore FILES
 *.*~
 docs/responses/**/*
+dist-gis-exercises.sublime-project
+dist-gis-exercises.sublime-workspace
 
 # DONT ignore FILES
 !docs/responses/distributed_systems/.gitkeep

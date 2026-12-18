@@ -1,0 +1,22 @@
+@page {
+  margin: 2cm;
+  size: A4 portrait;
+}
+
+figure { page-break-inside: avoid; }
+
+table {page-break-inside: avoid;}
+
+/* Tek başına duran görselleri ortala */
+p:has(> img:only-child) {
+  text-align: center;
+}
+
+/* Görselden sonra gelen italik paragrafı altlık olarak biçimlendir */
+p:has(> img:only-child) + p:has(> em:only-child) {
+  margin-top: 0.25rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #666;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
