@@ -121,12 +121,12 @@ list(mytest.operations)
 
 
 
-    [<owslib.map.wms130.OperationMetadata at 0x70b498102630>,
-     <owslib.map.wms130.OperationMetadata at 0x70b498102720>,
-     <owslib.map.wms130.OperationMetadata at 0x70b498102870>,
-     <owslib.map.wms130.OperationMetadata at 0x70b498102900>,
-     <owslib.map.wms130.OperationMetadata at 0x70b498102990>,
-     <owslib.map.wms130.OperationMetadata at 0x70b498102a20>]
+    [<owslib.map.wms130.OperationMetadata at 0x7b0028f9f470>,
+     <owslib.map.wms130.OperationMetadata at 0x7b0028f9ecc0>,
+     <owslib.map.wms130.OperationMetadata at 0x7b0028f9fa10>,
+     <owslib.map.wms130.OperationMetadata at 0x7b0028f9faa0>,
+     <owslib.map.wms130.OperationMetadata at 0x7b0028f9fb30>,
+     <owslib.map.wms130.OperationMetadata at 0x7b0028f9fbc0>]
 
 
 
@@ -178,7 +178,7 @@ print(mytest['WMS_DGM1_HAMBURG'].styles, '\n')
 print(mytest.getOperationByName('GetMap').formatOptions)
 ```
 
-    ['CRS:84', 'EPSG:25832', 'EPSG:3857', 'EPSG:4326', 'EPSG:4258', 'EPSG:25833', 'EPSG:4647', 'EPSG:3044', 'EPSG:31467'] 
+    ['EPSG:3044', 'CRS:84', 'EPSG:3857', 'EPSG:31467', 'EPSG:25832', 'EPSG:4326', 'EPSG:4647', 'EPSG:25833', 'EPSG:4258'] 
     
     (8.482047, 53.385591, 10.355638, 53.941383) 
     
@@ -219,6 +219,7 @@ As you may know that leaflet is well known and simple-to-use web map library bas
 
 ```python
 from ipyleaflet import Map
+import IPython
 
 center = (53.547668, 9.985685)
 my_map = Map(center=center, zoom=13)
@@ -228,9 +229,7 @@ my_map = Map(center=center, zoom=13)
 html_map = 'output/only_map.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -240,7 +239,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/only_map.html"
+    src="output/only_map.html"
     frameborder="0"
     allowfullscreen
 
@@ -256,6 +255,7 @@ Now, we can add our WMS service to the leaflet widget by specifying the connecti
 
 ```python
 from ipyleaflet import Map, basemaps, WMSLayer
+
 center = (53.547668, 9.985685)
 my_map = Map(basemap=basemaps.OpenStreetMap.Mapnik, center=center, zoom=13)
 my_wms = WMSLayer(
@@ -271,9 +271,7 @@ my_map.add(my_wms)
 html_map = 'output/map_with_wms.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -283,7 +281,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/map_with_wms.html"
+    src="output/map_with_wms.html"
     frameborder="0"
     allowfullscreen
 
@@ -320,9 +318,7 @@ my_map.add(my_wms)
 html_map = 'output/map_with_wms_via_owslib.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -332,7 +328,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/map_with_wms_via_owslib.html"
+    src="output/map_with_wms_via_owslib.html"
     frameborder="0"
     allowfullscreen
 
@@ -377,7 +373,7 @@ display(my_map) # Use this in Jupyter Lab
 
 ![Comparable Maps Configured with two different WMS Services](images/comparable_maps_w_wms.png)
 
-*Comparable Maps Configured with two different WMS Services (visible on Jupyter Lab via ipyLeaflet)*
+*Comparable Maps Configured with two different WMS Services (visible on Jupyter Lab via pyLeaflet)*
 
 - You might be wondering what happens to the console (or terminal window) after running the leaflet widget. The console is still there. All you need to show it again is to enable the console by going to View > Show Log Console in the python notebook window.
 
@@ -416,9 +412,7 @@ my_map.add(my_wms)
 html_map = 'output/map_with_marker_and_wms.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -428,7 +422,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/map_with_marker_and_wms.html"
+    src="output/map_with_marker_and_wms.html"
     frameborder="0"
     allowfullscreen
 
@@ -462,9 +456,7 @@ import IPython
 
 src = 'raw_codes/openlayers_empty_viewer.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px')
 ```
 
 
@@ -474,7 +466,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/openlayers_empty_viewer.html"
+    src="raw_codes/openlayers_empty_viewer.html"
     frameborder="0"
     allowfullscreen
 
@@ -535,9 +527,7 @@ import IPython
 
 src = 'raw_codes/openlayers_with_wms.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px')
 ```
 
 
@@ -547,7 +537,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/openlayers_with_wms.html"
+    src="raw_codes/openlayers_with_wms.html"
     frameborder="0"
     allowfullscreen
 
@@ -578,10 +568,9 @@ CesiumJS is a popular 3D Map view library that supports additional 3D assets (ob
 import IPython
 
 src = 'raw_codes/cesium_empty_viewer.html'
+# OSM WMTS/XYZ services might not work in the local machines due to the limitations.
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px')
 ```
 
 
@@ -591,7 +580,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_empty_viewer.html"
+    src="raw_codes/cesium_empty_viewer.html"
     frameborder="0"
     allowfullscreen
 
@@ -655,9 +644,7 @@ import IPython
 
 src = 'raw_codes/cesium_with_wms.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px')
 ```
 
 
@@ -667,7 +654,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_with_wms.html"
+    src="raw_codes/cesium_with_wms.html"
     frameborder="0"
     allowfullscreen
 
@@ -717,9 +704,8 @@ import IPython
 
 src = 'raw_codes/cesium_with_geojson.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px')
+
 ```
 
 
@@ -729,7 +715,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_with_geojson.html"
+    src="raw_codes/cesium_with_geojson.html"
     frameborder="0"
     allowfullscreen
 
@@ -763,9 +749,8 @@ import IPython
 
 src = 'raw_codes/cesium_with_wms_with_osm.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(src, width='100%', height='300px') 
+
 ```
 
 
@@ -775,7 +760,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_with_wms_with_osm.html"
+    src="raw_codes/cesium_with_wms_with_osm.html"
     frameborder="0"
     allowfullscreen
 
@@ -800,9 +785,9 @@ import IPython
 
 src = 'raw_codes/cesium_with_wms_with_osm_with_terrain.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+
+IPython.display.IFrame(src, width='100%', height='300px') 
+
 ```
 
 
@@ -812,7 +797,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_with_wms_with_osm_with_terrain.html"
+    src="raw_codes/cesium_with_wms_with_osm_with_terrain.html"
     frameborder="0"
     allowfullscreen
 
@@ -887,9 +872,9 @@ import IPython
 
 src = 'raw_codes/cesium_with_everything_custom.html'
 
-iframe_path = '../' + src
-#IPython.display.IFrame(src, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+
+IPython.display.IFrame(src, width='100%', height='300px')
+
 ```
 
 
@@ -899,7 +884,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../raw_codes/cesium_with_everything_custom.html"
+    src="raw_codes/cesium_with_everything_custom.html"
     frameborder="0"
     allowfullscreen
 

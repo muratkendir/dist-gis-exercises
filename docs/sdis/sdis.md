@@ -657,7 +657,6 @@ my_map.add(my_marker);
 html_map = 'output/only_map.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
 IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
@@ -707,7 +706,6 @@ my_map.add(my_marker);
 html_map = 'output/map_and_wms.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
 IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
@@ -781,7 +779,6 @@ my_map.add(my_marker);
 html_map = 'output/map_and_geojson.html'
 my_map.save(html_map)
 
-iframe_path = '../' + html_map
 IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
