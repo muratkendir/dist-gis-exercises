@@ -596,7 +596,7 @@ print('Layer Style : ', mytest['WMS_DGM1_HAMBURG'].styles, '\n')
 print('Supported Formats : ', mytest.getOperationByName('GetMap').formatOptions)
 ```
 
-    CRS Options :  ['EPSG:4258', 'EPSG:25833', 'EPSG:4647', 'EPSG:31467', 'CRS:84', 'EPSG:4326', 'EPSG:25832', 'EPSG:3857', 'EPSG:3044'] 
+    CRS Options :  ['EPSG:31467', 'EPSG:4326', 'CRS:84', 'EPSG:25833', 'EPSG:3044', 'EPSG:4258', 'EPSG:3857', 'EPSG:25832', 'EPSG:4647'] 
     
     Bounding Box :  (8.482047, 53.385591, 10.355638, 53.941383) 
     
@@ -658,8 +658,7 @@ html_map = 'output/only_map.html'
 my_map.save(html_map)
 
 iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -669,7 +668,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/only_map.html"
+    src="output/only_map.html"
     frameborder="0"
     allowfullscreen
 
@@ -709,8 +708,7 @@ html_map = 'output/map_and_wms.html'
 my_map.save(html_map)
 
 iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -720,7 +718,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/map_and_wms.html"
+    src="output/map_and_wms.html"
     frameborder="0"
     allowfullscreen
 
@@ -784,8 +782,7 @@ html_map = 'output/map_and_geojson.html'
 my_map.save(html_map)
 
 iframe_path = '../' + html_map
-#IPython.display.IFrame(html_map, width='100%', height='300px') # Works only in Jupyter Lab
-IPython.display.IFrame(iframe_path, width='100%', height='300px')
+IPython.display.IFrame(html_map, width='100%', height='300px')
 ```
 
 
@@ -795,7 +792,7 @@ IPython.display.IFrame(iframe_path, width='100%', height='300px')
 <iframe
     width="100%"
     height="300px"
-    src="../output/map_and_geojson.html"
+    src="output/map_and_geojson.html"
     frameborder="0"
     allowfullscreen
 
