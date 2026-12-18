@@ -11,7 +11,7 @@ Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu
 
 **Run the Python Notebooks via Binder:**
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/muratkendir/dist-gis-exercises/main)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/muratkendir/dist-gis-exercises/main?urlpath=lab/tree/docs)
 
 ## Exercises
 

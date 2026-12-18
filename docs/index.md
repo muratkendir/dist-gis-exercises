@@ -13,7 +13,7 @@ Last Updated : WiSe 2026 - 2027
 
 **Run the Python Notebook via Binder:**
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/muratkendir/dist-gis-exercises/main)
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/muratkendir/dist-gis-exercises/main?urlpath=lab/tree/docs)
 
 
 ## Exercises
