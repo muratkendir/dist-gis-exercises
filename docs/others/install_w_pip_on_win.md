@@ -1,6 +1,6 @@
 ## Local Installation for Windows
 
-![Gates](images/gates.png)
+<img style="float:right; width:150px; height:auto;" align="right" width=150 src="images/gates.png">
 
 ### Prerequisites:
 

@@ -1,6 +1,6 @@
 # Local installation for Linux:
 
-![Kowalski](images/kowalski.png)
+<img style="float:right; width:150px; height:auto;" align="right" width=150 src="images/kowalski.png">
 
 ## Prerequisites:
 

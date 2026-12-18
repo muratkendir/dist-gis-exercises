@@ -11,4 +11,4 @@ OWSLib==0.32.0
 Pillow==11.0.0
 pyproj==3.7.0
 requests==2.32.3
-xmltodict==1.1.1
+xmltodict==1.0.6
