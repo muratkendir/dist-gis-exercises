@@ -3,9 +3,9 @@
 ## The notebooks used in the "Distributed Geoinformation Systems and Cloud Computing" courses
 
 Main Author: M. Sc. Murat Kendir
-Supervisor: Prof. Thomas Kolb
+Supervisor: Prof. Thomas Kolbe
 
-Thanks for contributions : Rupal Srivastava
+Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu
 
 Contact: murat.kendir(at)tum.de
 

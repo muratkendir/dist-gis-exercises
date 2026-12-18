@@ -1,4 +1,4 @@
-# dist-gis-exercises
+# Distributed GIS & Cloud Computing - Exercises (dist-gis-exercises)
 
 ## The notebooks used in the "Distributed Geoinformation Systems and Cloud Computing" courses
 
@@ -6,6 +6,8 @@ Main Author: M. Sc. Murat Kendir
 Supervisor: Prof. Thomas Kolbe
 
 Contact: murat.kendir(at)tum.de
+
+Special Thanks for the contributions of : Rupal Srivastava, Fan Wang, Jicang Zhu
 
 **Run the Python Notebooks via Binder:**
 
